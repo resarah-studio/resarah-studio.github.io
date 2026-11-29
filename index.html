@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>皇霆鞋業｜女鞋、包包、皮帶與小皮件開發代工</title>
+<meta name="description" content="陪你把想法做成自己的商品。皇霆鞋業提供女鞋、包包、皮帶與小皮件的品牌開發與代工，從你的售價和上架時間往回推，建議材料與做法。">
+<meta property="og:title" content="皇霆鞋業｜陪你把想法做成自己的商品">
+<meta property="og:description" content="女鞋、包包、皮帶與小皮件開發代工。每款 300 件起，台灣驗貨。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--paper:#fff;--ink:#3E3530;--sub:#857A70;--gold:#B8955A;--gold-d:#94763F;--blush:#F3E3E1;--blush-d:#E8C9C6;--line:#E7DDCF;--ng:#B9473F;--warn:#9A6A12;--ok:#4F7D4F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.serif{font-family:"Noto Serif TC","Songti TC",serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+
+/* 上方分頁 */
+.tabs{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.tabs .in{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 16px;max-width:760px;margin:0 auto}
+.tabs .in::-webkit-scrollbar{display:none}
+.tabs .logo{flex:none;font-weight:700;color:var(--gold-d);margin-right:6px;font-size:15px;letter-spacing:.08em}
+.tabs a{flex:none;text-decoration:none;font-size:14px;color:var(--sub);padding:5px 12px;border-radius:999px;border:1px solid transparent}
+.tabs a.on{color:var(--ink);border-color:var(--gold);background:#fff}
+
+/* 每一格分鏡 */
+.scene{padding:56px 0 8px}
+.kicker{font-size:13px;letter-spacing:.2em;color:var(--gold-d);margin:0 0 6px}
+.no{font-family:"Noto Serif TC",serif;color:var(--gold);font-size:13px;margin-right:6px}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;line-height:1.35;margin:0}
+h2{font-size:26px;margin-bottom:14px}
+h3{font-size:18px;margin-bottom:6px}
+p{margin:0 0 14px}
+.lead{font-size:17px}
+.muted{color:var(--sub);font-size:14px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* 照片位置（之後換成真的照片） */
+.shot{position:relative;width:100%;background:linear-gradient(135deg,#EFE6DA,#E6D8C6);border-radius:4px;overflow:hidden;margin:0 0 18px;display:flex;align-items:flex-end}
+.shot.r45{aspect-ratio:4/5}.shot.r43{aspect-ratio:4/3}.shot.r34{aspect-ratio:3/4}.shot.r11{aspect-ratio:1/1}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot .cap{position:relative;margin:12px;background:rgba(255,255,255,.86);border-radius:6px;padding:8px 10px;font-size:12px;line-height:1.5;color:var(--sub)}
+.shot .cap b{color:var(--ink);display:block;font-size:13px}
+.bleed{margin-left:-20px;margin-right:-20px;width:calc(100% + 40px);border-radius:0}
+
+/* 封面 */
+.cover{position:relative;padding:0}
+.cover .shot{margin:0;border-radius:0;aspect-ratio:4/5;max-height:34vh;width:100%}
+.cover .text{padding:26px 20px 8px;max-width:560px;margin:0 auto}
+.cover h1{font-size:30px;margin-bottom:10px;letter-spacing:.02em}
+.cover .sub{color:var(--sub);font-size:15px;margin-bottom:10px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.facts span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--gold-d)}
+.nums3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 14px}
+.nums3 div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.nums3 b{display:block;font-family:"Noto Serif TC",serif;font-size:19px;color:var(--gold-d);line-height:1.3}
+.nums3 span{font-size:12px;color:var(--sub)}
+
+/* 按鈕 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--gold-d);border-color:var(--gold-d)}
+.btn.ghost{background:transparent;color:var(--gold-d)}
+.btn.line{background:#06C755;border-color:#06C755}
+.btn.block{width:100%}
+.btn:disabled{opacity:.6;cursor:wait}
+.textlink{display:inline-block;margin-top:10px;font-size:14px;color:var(--gold-d)}
+.cta{display:flex;flex-direction:column;gap:10px;margin:18px 0 6px}
+
+/* 卡片、列表 */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.card .tag{display:inline-block;font-size:12px;background:var(--blush);color:#8E5B57;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.worry{border-left:3px solid var(--blush-d);padding:2px 0 2px 14px;margin:0 0 18px}
+.worry b{display:block;font-family:"Noto Serif TC",serif;font-size:17px;margin-bottom:2px}
+.flow{display:flex;flex-direction:column;gap:0;margin:6px 0 18px}
+.flow .step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.flow .arrow{text-align:center;color:var(--gold);line-height:1.2;font-size:18px}
+.flow .step.gold{background:var(--gold);color:#fff;border-color:var(--gold)}
+.chiplist{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chiplist span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+table.vs{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;margin-bottom:16px;font-size:15px}
+table.vs th,table.vs td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left;vertical-align:top}
+table.vs th{background:var(--blush);font-weight:700}
+table.vs tr:last-child td{border-bottom:0}
+
+/* 時間軸 */
+.timeline{list-style:none;margin:0 0 16px;padding:0 0 0 22px;border-left:2px solid var(--blush-d)}
+.timeline li{position:relative;padding:0 0 20px 6px}
+.timeline li::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.timeline .days{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--gold);border-radius:999px;padding:1px 10px;margin-left:6px}
+
+/* 費用 */
+.bignums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 16px}
+.bignum{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 12px;text-align:center}
+.bignum b{display:block;font-family:"Noto Serif TC",serif;font-size:30px;color:var(--gold-d);line-height:1.2}
+.bignum span{font-size:13px;color:var(--sub)}
+
+/* 常見問題 */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{list-style:none;cursor:pointer;padding:14px 44px 14px 16px;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--gold)}
+details[open] summary::after{content:"－"}
+details .ans{padding:0 16px 14px;color:#5A5048}
+
+/* 開工 */
+/* 短片 */
+.clip{margin:8px 0 18px}
+.clip .frame{position:relative;aspect-ratio:4/5;max-height:70vh;width:100%;background:linear-gradient(135deg,#3E3530,#6B5A4C);border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.clip video{width:100%;height:100%;object-fit:cover;display:block}
+.clip .ph{color:#F5ECE0;text-align:center;padding:20px;font-size:13px;line-height:1.6}
+.clip .ph b{display:block;font-size:15px;margin-bottom:4px}
+.clip .play{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);white-space:nowrap;background:rgba(255,255,255,.94);color:var(--ink);border:0;border-radius:999px;padding:11px 20px;font-weight:700;display:flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.clip .play::before{content:"";width:0;height:0;border-left:11px solid var(--gold);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.clip.playing .play{display:none}
+.clip .sub{margin-top:8px;font-size:14px;color:var(--sub)}
+.clip .after{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+/* 你手上有什麼 */
+.have{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 16px}
+.have .q{font-weight:700;margin-bottom:10px}
+.have .pills span{font-size:15px}
+.have .tip{display:none;margin-top:12px}
+.have .tip.on{display:block}
+/* 合作之後：進度頁示範 */
+.phone{max-width:320px;margin:8px auto 16px;background:#fff;border:8px solid #2F2925;border-radius:30px;padding:16px 14px 18px;box-shadow:0 12px 30px rgba(62,53,48,.18)}
+.phone .ph-top{font-size:12px;color:var(--sub);text-align:center;margin-bottom:8px}
+.phone .ph-title{font-family:"Noto Serif TC",serif;font-weight:700;font-size:17px;margin-bottom:2px}
+.bar7{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:10px 0 4px}
+.bar7 i{height:6px;border-radius:3px;background:var(--line)}
+.bar7 i.on{background:var(--gold)}
+.bar7lbl{display:grid;grid-template-columns:repeat(7,1fr);font-size:10px;color:var(--sub);text-align:center;margin-bottom:12px}
+.ph-ask{background:#FFF6DC;border-radius:10px;padding:10px;font-size:13px;margin-bottom:10px}
+.ph-row{display:flex;justify-content:space-between;font-size:13px;border-top:1px solid var(--line);padding:8px 0}
+.back{background:#FFF9F0;border:1px solid #E9D5B4;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:15px}
+.back b{color:var(--gold-d)}
+.back ul{list-style:none;margin:6px 0;padding:0}
+.back li{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #F0E2CB;padding:6px 0}
+.demo-tag{display:inline-block;font-size:11px;background:var(--blush);color:#8E5B57;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.celebrate{background:linear-gradient(160deg,#FFF9F0,#F6E7D2);border:1px solid #E9D5B4;border-radius:18px;padding:26px 20px;text-align:center;margin-bottom:16px}
+.celebrate .big{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:700;color:var(--gold-d);margin:6px 0}
+.celebrate .date{display:inline-block;margin-top:8px;background:#fff;border-radius:999px;padding:4px 14px;font-size:14px}
+
+/* 表單 */
+.form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 18px;margin:8px 0 18px}
+.steps{display:flex;gap:6px;margin-bottom:14px}
+.steps span{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.steps span.on{background:var(--gold)}
+.field{margin-bottom:16px}
+.field>label,.lbl{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.req{color:var(--ng);margin-left:2px}
+.hint{font-size:13px;color:var(--sub);margin-top:4px}
+.err{font-size:13px;color:var(--ng);font-weight:700;margin-top:4px}
+.bad input,.bad select,.bad textarea,.bad .pills{outline:2px solid #EFC2BE;border-radius:10px}
+input,select,textarea{width:100%;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:11px 12px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{position:relative}
+.pills input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.pills span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;cursor:pointer;background:#fff}
+.pills input:checked+span{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:700}
+.pills input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{border-radius:10px;padding:10px 12px;font-size:14px;margin-top:8px}
+.note.warn{background:#FCF3E3;color:var(--warn)}
+.note.ng{background:#FBEDEC;color:var(--ng);font-weight:700}
+.note.ok{background:#EDF5ED;color:var(--ok)}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.check{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:15px;cursor:pointer}
+.check input{width:20px;height:20px;min-height:0}
+input:disabled{background:#F3EFE9;color:var(--sub)}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px;margin:10px 0}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.done{text-align:center;padding:10px 0}
+.done .big{font-family:"Noto Serif TC",serif;font-size:22px;font-weight:700;margin:8px 0}
+
+/* 頁尾與底部固定按鈕 */
+footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(250,247,242,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.dock.show{transform:none}
+.dock .btn{flex:1;min-height:46px;padding:10px 8px;font-size:15px}
+@media (min-width:760px){
+  .cover{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;max-width:1100px;margin:0 auto;gap:40px;padding:30px 24px}
+  .cover .shot{border-radius:6px;max-height:none}
+  .cover h1{font-size:40px}
+  .wrap{max-width:620px}
+  .bleed{margin-left:0;margin-right:0;width:100%;border-radius:6px}
+  .dock{justify-content:center}
+  .dock .btn{flex:0 0 240px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div style="background:#3E3530;color:#fff;text-align:center;font-size:13px;padding:6px 12px">測試中，尚未正式開放</div>
+
+<nav class="tabs" aria-label="頁面分段"><div class="in">
+  <span class="logo">皇霆鞋業</span>
+  <a href="#about">我們是誰</a>
+  <a href="#ways">合作方式</a>
+  <a href="#timeline">時程</a>
+  <a href="#pricing">費用</a>
+  <a href="#faq">常見問題</a>
+  <a href="#join">填需求</a>
+</div></nav>
+
+<!-- 封面：一進來就看到做什麼、起訂量、交期 -->
+<header class="cover" id="top">
+  <div class="shot r45" data-photo="cover"><div class="cap"><b>照片：工作桌上的皮料、紙版與師傅的手</b>俯拍，自然光，看得到皮料紋理和五金</div></div>
+  <div class="text">
+    <p class="kicker">皇霆鞋業｜女鞋、包包、皮帶與小皮件開發代工</p>
+    <h1>陪你把想法<br>做成自己的商品</h1>
+    <div class="facts"><span><b>每款 300 件起</b></span><span><b>第一版樣 20～30 天</b></span></div>
+    <div class="cta">
+      <a class="btn" href="#timeline">看時程與費用</a>
+      <a class="btn line" data-line href="#join">加 LINE 問我的款</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- 怎麼開始＋反推法 -->
+<section class="scene reveal" id="story"><div class="wrap">
+  <p class="kicker">怎麼開始</p>
+  <h2>什麼時候該開始？<br>我們幫你往回算</h2>
+  <p class="lead">不是跟你要資料，是陪你算：想在那個時間、用那個價格賣，現在該動哪一步。你準備好了嗎？</p>
+  <div class="flow">
+    <div class="step"><b>你想賣的價格＋上架時間</b></div>
+    <div class="arrow">↓</div>
+    <div class="step"><b>往回推出合理的成本與時程</b><br><span class="muted">材料要現貨還是訂做、要不要開模</span></div>
+    <div class="arrow">↓</div>
+    <div class="step gold"><b>建議你的材料、做法與包裝</b></div>
+  </div>
+  <p class="muted">從你的賣價出發，不是先報價再讓你想辦法賣。還沒決定也可以先聊。</p>
+  <div class="have" id="calc">
+    <div class="q">你希望什麼時候上架？</div>
+    <select id="calcMonth" aria-label="希望上架的年月"></select>
+    <div id="calcOut" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- 我們是誰 -->
+<section class="scene reveal" id="about"><div class="wrap">
+  <div class="shot r43 bleed" data-photo="about"><div class="cap"><b>照片：台灣工作現場，看得出在做哪一道工序</b>中景，師傅正在工作</div></div>
+  <p class="kicker">我們是誰</p>
+  <h2>從一張紙版，<br>到一整批出貨</h2>
+  <p>皇霆鞋業做女鞋、包包、皮帶與小皮件的開發代工。紙版、楦頭、選料、打樣、量產到驗貨，一路陪品牌把一款商品做出來。</p>
+  <div class="shot r43" data-photo="about2"><div class="cap"><b>照片：同一款自有示範品的紙版與初版樣</b>圖說：師傅比對紙版與初版樣，確認鞋口線條（依實際動作改字）</div></div>
+</div></section>
+
+<!-- 三種合作方式 -->
+<section class="scene reveal" id="ways"><div class="wrap">
+  <p class="kicker">合作方式</p>
+  <h2>三種方式，<br>選一條路開始</h2>
+  <div class="card"><h3>完全自主開發</h3><p>從你的設計與需求，評估材料、五金和結構怎麼做。</p></div>
+  <div class="card"><h3>現有款小幅修改</h3><p>從我們的現有款出發，確認哪些細節能調整。可以改到什麼程度，電話裡一起討論。</p></div>
+  <div class="card"><h3>現有款直接做</h3><p>從現有款選擇，確認後安排生產。</p></div>
+  <p class="muted">開發費依項目估算，有量產就不收。</p>
+</div></section>
+
+<!-- 你手上有什麼 -->
+<section class="scene reveal" id="bring"><div class="wrap">
+  <div class="shot r43 bleed" data-photo="bring"><div class="cap"><b>照片：自進商品、參考照片和示意設計圖並排</b>俯拍</div></div>
+  <p class="kicker">準備資料</p>
+  <h2>你手上有什麼？</h2>
+  <p>先給你手上有的資料，指出想保留和想改的地方。</p>
+  <div class="have" id="have">
+    <div class="pills">
+      <label><input type="radio" name="have" value="item"><span>有實品</span></label>
+      <label><input type="radio" name="have" value="ref"><span>有參考圖</span></label>
+      <label><input type="radio" name="have" value="design"><span>有設計圖</span></label>
+    </div>
+    <div class="tip" data-tip="item"><div class="note ok">有實品：拍正面、側面、底部和細節，告訴我們想保留哪裡、想改哪裡。</div></div>
+    <div class="tip" data-tip="ref"><div class="note ok">有參考圖：圈出想保留的地方，再告訴我們哪裡想改。</div></div>
+    <div class="tip" data-tip="design"><div class="note ok">有設計圖：附上尺寸和材料想法，有指定的五金也一起標出來。</div></div>
+    <div class="tip" data-tip="any" style="margin-top:10px"><a class="btn line block" data-line href="#join">加 LINE 傳參考圖</a></div>
+  </div>
+</div></section>
+
+<!-- 時程 -->
+<section class="scene reveal" id="timeline"><div class="wrap">
+  <p class="kicker">時程</p>
+  <h2>建議上架前半年<br>開始開發</h2>
+  <div class="nums3">
+    <div><b>20～30 天</b><span>第一版樣</span></div>
+    <div><b>約 10 天</b><span>後續每一版</span></div>
+    <div><b>60～70 天</b><span>首單生產</span></div>
+  </div>
+  <p>已有上架日，可以先告訴我們，一起倒排。</p>
+  <ul class="timeline">
+    <li><b>討論與反推</b><br><span class="muted">加 LINE、看資料、反推材料與做法</span></li>
+    <li><b>第一版樣</b><br><span class="muted">材料有現貨會比較快</span></li>
+    <li><b>修改</b><br><span class="muted">每版約 10 天，已含寄送；要重新訂料或開模，另外加時間</span></li>
+    <li><b>確認樣</b><br><span class="muted">你點頭了，才進生產</span></li>
+    <li><b>首單生產</b><br><span class="muted">要訂做材料或開模，會再加時間</span></li>
+    <li><b>台灣驗貨、出貨</b></li>
+  </ul>
+  <div class="clip" data-clip="sample" data-label="看紙版怎麼變成樣品" data-sub="紙版 → 裁片 → 第一版樣。" data-shot="紙版、裁片、第一版樣三個畫面，每個畫面標一個階段（6～12 秒）">
+    <div class="after"><a class="textlink" href="#pricing">看起訂量與開發費</a></div>
+  </div>
+</div></section>
+
+<!-- 費用 -->
+<section class="scene reveal" id="pricing"><div class="wrap">
+  <p class="kicker">費用</p>
+  <h2>開發費和單價<br>分開算</h2>
+  <div class="bignums">
+    <div class="bignum"><b>300 件</b><span>每款起訂</span></div>
+    <div class="bignum"><b>約 2 萬</b><span>開發費，依開發內容而定</span></div>
+  </div>
+  <p>開發費有量產就不收。開發費和量產單價分開報，方便你用單件成本估毛利；之後補單，報價也不會被開發費墊高。</p>
+  <p class="muted">少量可以討論。數量低於 300 件時，開發費需另外支付。最後的價格會因為材料選擇和打樣次數而調整。</p>
+  <a class="btn line block" data-line href="#join">加 LINE 聊這一款</a>
+  <a class="textlink" href="#faq">看常見問題</a>　<a class="textlink" href="#ways">回看三種合作方式</a>
+</div></section>
+
+<!-- 怕撞款、專屬五金 -->
+<section class="scene reveal" id="worry"><div class="wrap">
+  <p class="kicker">做出你的樣子</p>
+  <h2>擔心跟市面上的<br>款式太像？</h2>
+  <div class="worry"><b>先看哪裡能改出差異</b>輪廓、結構和五金能改哪些地方，一開始就一起看。從現有款小改時，也會先說明會保留哪些特徵。</div>
+  <div class="worry"><b>想要自己的五金、配件或品牌標？</b>傳參考圖和尺寸給我們，先評估做法，再確認要不要開模。</div>
+  <div class="clip" data-clip="hardware" data-label="看扣件怎麼裝" data-sub="先確認比例、位置和開合手感。" data-shot="從工作桌上挑一枚扣件，到師傅放上皮料試位置（近拍，6～12 秒）">
+    <div class="after"><a class="textlink" href="#faq-hardware" data-openfaq>自己的扣件可以做嗎？</a></div>
+  </div>
+</div></section>
+
+<!-- 台灣或大陸 -->
+<section class="scene reveal" id="where"><div class="wrap">
+  <p class="kicker">在哪裡生產</p>
+  <h2>台灣或大陸，<br>都在台灣驗貨</h2>
+  <p>可以安排台灣或大陸生產，依款式、預算和交期評估。一般來說，台灣生產價格較高，大陸生產價格較低。兩地生產的商品，都在台灣驗貨後才交給你。</p>
+  <div class="clip" data-clip="qc" data-label="看現場怎麼量尺寸" data-sub="台灣驗貨現場｜核對包身尺寸。" data-shot="師傅拿尺核對尺寸，帶到尺、檢查部位和師傅的手（中景，6～12 秒）">
+    <div class="after"><a class="textlink" href="#timeline">看首單生產時間</a></div>
+  </div>
+</div></section>
+
+<!-- 先說好的事 -->
+<section class="scene reveal" id="honest"><div class="wrap">
+  <div class="shot r43 bleed" data-photo="honest"><div class="cap"><b>照片：同一款自有示範品的兩版樣並排</b>只標一個實際修改點，例如「第 2 版｜調整包口挺度」</div></div>
+  <p class="kicker">先說好的事</p>
+  <h2>打樣時，<br>我們一起確認</h2>
+  <div class="worry"><b>材料需要替換時</b>原定材料若找不到，我們會提供備選一起確認。</div>
+  <div class="worry"><b>比例、挺度與手感</b>會在打樣時一起看、一起調整。</div>
+  <div class="worry"><b>價格跟著打樣走</b>修改次數和材料選擇，都會影響最後的價格。</div>
+</div></section>
+
+<!-- 常見問題 -->
+<section class="scene reveal" id="faq"><div class="wrap">
+  <p class="kicker">常見問題</p>
+  <h2>你可能想問</h2>
+  <details open><summary>每款 300 件，可以分色或分尺寸嗎？</summary><div class="ans">每款起訂 300 件。你可以先提供想做的顏色、尺寸和各自的數量，我們會依款式、材料與生產安排確認怎麼配。</div></details>
+  <details><summary>開發費怎麼算？為什麼另外報？</summary><div class="ans">開發費約 2 萬元，依開發內容而定，有量產就不收。開發與量產分開報價，你看單件成本時就能直接拿去算毛利。</div></details>
+  <details><summary>我只有照片，可以開始嗎？</summary><div class="ans">可以先傳照片、實品或設計圖，再說說你喜歡哪裡、想改哪裡。我們看過資料後，會建議從現有款調整，還是另外開發。</div></details>
+  <details><summary>擔心跟市面上的款式太像，怎麼辦？</summary><div class="ans">我們會先看輪廓、結構和五金哪些地方能做出差異。用現有款小改時，也會先讓你知道原款會保留哪些特徵。</div></details>
+  <details id="faq-hardware"><summary>我可以做自己的扣件或五金嗎？</summary><div class="ans">可以先討論。請傳五金的參考圖、預計尺寸和使用位置。我們會先評估做法，再確認是否需要開模，以及相關費用和交期。<br><a class="textlink" data-line href="#join">加 LINE 傳五金參考圖</a></div></details>
+  <details><summary>我想賣這個價位，你們能先估嗎？</summary><div class="ans">可以。等你提供銷售通路、建議售價和商品款式之後，我們可以幫你預估價格。資料齊全後需要 7 個工作天。這是預估價，不是最後價格，最後的價格會依材料和打樣結果調整。</div></details>
+  <details><summary>我想趕某個檔期，來得及嗎？</summary><div class="ans">第一版樣約 20～30 天，後續每版約 10 天，首單生產約 60～70 天。建議上架前半年開始。已有上架日的話，先把日期給我們，一起倒排。</div></details>
+  <details><summary>能選台灣生產嗎？大陸做的在哪裡驗貨？</summary><div class="ans">可以安排在台灣或大陸生產，會依款式、預算和交期一起評估。兩地生產的商品都在台灣驗貨。</div></details>
+  <details><summary>如果找不到我要的材料，或做出來和圖不一樣呢？</summary><div class="ans">原定材料需要替換時，我們會一起看備選。成品的比例、挺度和手感可能和圖面有差異，打樣時會一起確認哪些細節需要調整。</div></details>
+  <details><summary>我的圖和樣品會被放上網站嗎？</summary><div class="ans">不會。這一頁只用工廠、製程與我們自己的素材，客人的商品照片和名字都不會刊登。對開發資料有保密需求，可以在開始前提出。</div></details>
+  <div class="cta"><a class="btn line" data-line href="#join">加 LINE 聊我的款</a></div>
+  <a class="textlink" href="#ways">回看合作方式</a>
+</div></section>
+
+<!-- 一起工作＋開工＋進度頁 -->
+<section class="scene reveal" id="together"><div class="wrap">
+  <p class="kicker">一起工作的樣子</p>
+  <h2>聯絡之後，<br>會發生什麼</h2>
+  <p>先從 LINE 聊品類和上架時間。確認合作後建群組，打樣、修改與量產進度都在這裡對接。</p>
+  <div class="flow">
+    <div class="step"><b>第一步｜說說你是誰、想做什麼</b><br><span class="muted">品類、售價、上架時間和聯絡資料</span></div>
+    <div class="arrow">↓</div>
+    <div class="step"><b>第二步｜補齊通路和款式資料</b><br><span class="muted">在哪裡賣、商品或圖片、一定要保留的細節</span></div>
+    <div class="arrow">↓</div>
+    <div class="step gold"><b>第三步｜為你預估價格</b><br>銷售通路、建議售價、商品款式都齊了之後，7 個工作天給你預估價。</div>
+  </div>
+  <p class="muted">預估價不是最後價格，最後會依材料和打樣結果調整。</p>
+  <div class="shot r43" data-photo="start"><div class="cap"><b>照片：師傅裁下第一刀</b>圖說：確認開發方向後，開始做第一版樣</div></div>
+  <div class="celebrate">
+    <div>🎉</div>
+    <div class="big">恭喜，正式開始開發</div>
+    <div class="muted">確認開發和開始生產的那一天，我們會在群組送你一張恭喜卡片。</div>
+  </div>
+  <div class="card" id="portal">
+    <h3>合作後的專屬進度頁<span class="demo-tag">示範畫面</span></h3>
+    <p>開連結就能看目前進度、下一步，以及有哪些事項等你確認。</p>
+    <div class="ph-row"><span>目前</span><b>第一版樣已寄出</b></div>
+    <div class="ph-row"><span>待你確認</span><b>試穿後回覆修改處</b></div>
+    <div class="ph-row"><span>下一步</span><b>確認修樣內容</b></div>
+    <a class="btn ghost block" href="demo.html" style="margin-top:12px">看示範進度頁</a>
+  </div>
+  <div class="cta"><a class="btn block" href="#join">填寫合作需求</a><a class="btn line block" data-line href="#join">加 LINE 聊需求</a></div>
+</div></section>
+
+<!-- 14 填需求 -->
+<section class="scene reveal" id="join"><div class="wrap">
+  <p class="kicker">開始聊聊</p>
+  <h2>先談你想做哪一款。</h2>
+  <p>你告訴我們售價和上架時間，我們幫你往回算什麼時候該開始。</p>
+  <div class="cta"><a class="btn line" data-line href="#join">加 LINE 聊需求</a></div>
+
+  <div class="form" id="formBox">
+    <div class="steps"><span class="on" id="bar1"></span><span id="bar2"></span></div>
+    <form id="f1" novalidate>
+      <p class="lbl" style="margin-bottom:12px">第一步｜先幫你算時間，再認識你</p>
+      <div class="field" data-f="items"><span class="lbl">想做什麼<span class="req">＊</span></span>
+        <div class="pills" data-name="items" data-multi></div><div class="err"></div></div>
+      <div class="field" data-f="price"><label for="price">預計售價（新台幣）<span class="req">＊</span></label>
+        <input id="price" name="price" inputmode="numeric" placeholder="例如 2980"><label class="check"><input type="checkbox" id="priceUndecided"> 還沒決定</label><div class="hint">有了售價，我們才能幫你往回看材料和做法怎麼選。</div><div class="err"></div></div>
+      <div class="field" data-f="launch"><label for="launch">希望上架的年月<span class="req">＊</span></label>
+        <select id="launch" name="launch"></select><div id="launchNote"></div><div class="err"></div></div>
+      <div class="field" data-f="kind"><span class="lbl">您是公司還是個人<span class="req">＊</span></span><div class="pills" data-name="kind"></div><div class="hint">讓我們知道在跟誰合作，之後開發票也用得到。</div><div class="err"></div></div>
+      <div id="companyBox" hidden>
+        <div class="field" data-f="company"><label for="company">公司名稱（發票抬頭）<span class="req">＊</span></label><input id="company" name="company" autocomplete="organization"><div class="err"></div></div>
+        <div class="field" data-f="taxId"><label for="taxId">統一編號<span class="req">＊</span></label><input id="taxId" name="taxId" inputmode="numeric" maxlength="8"><div class="err"></div></div>
+      </div>
+      <div class="field" data-f="name"><label for="name">怎麼稱呼您<span class="req">＊</span></label><input id="name" name="name" autocomplete="name"><div class="err"></div></div>
+      <div class="field" data-f="phone"><label for="phone">手機<span class="req">＊</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09 開頭 10 碼，海外請加 +國碼"><div class="hint">手機是你在皇霆的專屬編號，用來辨識你的詢問和之後的合作資料。</div><div class="err"></div></div>
+      <div class="two">
+        <div class="field" data-f="line"><label for="line">LINE ID</label><input id="line" name="line" autocomplete="off"><div class="err"></div></div>
+        <div class="field" data-f="email"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><div class="err"></div></div>
+      </div>
+      <div class="hint" style="margin:-8px 0 14px">偏好用 LINE 或 Email 接收回覆，可以在這裡補填（選填）。</div>
+      <div class="trap" aria-hidden="true"><label>網站<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div id="msg1"></div>
+      <button class="btn block" id="go1">送出合作需求</button>
+    </form>
+
+    <form id="f2" novalidate hidden>
+      <div class="note ok" style="margin:0 0 10px">已收到你的需求！手上有參考資料，可以現在補，也可以稍後用 LINE 傳。</div><div class="two" style="margin-bottom:16px"><button type="button" class="btn ghost" id="skip2">略過，完成</button><a class="btn line" data-line href="#join">用 LINE 傳資料</a></div>
+      <p class="lbl" style="margin-bottom:12px">第二步｜補齊資料，讓我們往回算得更準</p>
+      <div class="hint" style="margin:-8px 0 14px">想請我們預估價格，需要有：銷售通路、建議售價、商品款式。</div>
+      <div class="field" data-f="brand"><label for="brand">品牌名稱<span class="req">＊</span></label><input id="brand" name="brand" placeholder="還沒取名可以寫「還沒決定」"><div class="err"></div></div>
+      <div class="field" data-f="channels"><span class="lbl">在哪裡賣<span class="req">＊</span>（可複選）</span><div class="pills" data-name="channels" data-multi></div><div class="err"></div></div>
+      <div class="field" data-f="way"><span class="lbl">想用哪種方式合作<span class="req">＊</span></span><div class="pills" data-name="way"></div><div class="err"></div></div>
+      <div class="field" data-f="provide"><span class="lbl">您可以提供什麼<span class="req">＊</span></span><div class="pills" data-name="provide"></div><div class="err"></div></div>
+      <div class="field" data-f="qty"><span class="lbl">第一批大約做多少<span class="req">＊</span></span><div class="pills" data-name="qty"></div><div id="qtyNote"></div><div class="err"></div></div>
+      <div class="field" data-f="place"><span class="lbl">希望在哪裡生產<span class="req">＊</span></span><div class="pills" data-name="place"></div><div class="err"></div></div>
+      <div class="field" data-f="worries"><span class="lbl">在意的事（可複選）</span><div class="pills" data-name="worries" data-multi></div></div>
+      <div class="field" data-f="photos"><label for="photos">參考照片（最多 5 張）</label><input id="photos" type="file" accept="image/*" multiple><div class="thumbs" id="thumbs"></div><div class="err"></div></div>
+      <div class="field" data-f="note"><label for="note">其他想說的</label><textarea id="note" name="note" rows="3"></textarea></div>
+      <div id="msg2"></div>
+      <button class="btn block" id="go2">送出完整資料</button>
+      
+    </form>
+
+    <div class="done" id="done" hidden>
+      <div style="font-size:34px">🎉</div>
+      <div class="big">謝謝你，資料收到了！</div>
+      <div id="doneNext"></div>
+      <p>我們會依你留的聯絡方式回覆。<br>還有參考圖或細節，可以直接傳到 LINE。</p>
+      <a class="btn line block" data-line href="#join">到 LINE 補傳參考圖</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p class="serif" style="font-size:16px;color:var(--ink)">皇霆鞋業</p>
+  <p>女鞋・包包・皮帶・小皮件　品牌開發與代工</p>
+  <div class="links"><a data-line href="#join">官方 LINE</a><a id="linkIg" hidden target="_blank" rel="noopener">Instagram</a><a id="linkWeb" hidden target="_blank" rel="noopener">官網</a></div>
+</div></footer>
+
+<div class="dock" id="dock">
+  <a class="btn line" data-line href="#join">加 LINE 聊需求</a>
+  <a class="btn ghost" href="#join" id="dockForm" style="background:#fff">填寫合作需求</a>
+</div>
+
+<script>
+/* ===== 設定：之後只要改這裡 ===== */
+var CONFIG = {
+  endpoint: 'https://script.google.com/macros/s/AKfycbx8x14VMgdTDygG3GIXbuoO8rpgXcCPX0UiLR8R5mPYaKw_Jfj_EsrmY98SlvDGgDoS/exec',   // 貿易 App 的網址，收需求表用
+  line: '',       // 皇霆鞋業 LINE 加好友連結
+  fbPixel: '',    // FB（Meta）像素編號
+  gtag: '',       // Google 廣告編號，例如 AW-123456789
+  gadsLead: '',   // Google 廣告「詢價」轉換標籤，例如 AW-123456789/abcDEF
+  instagram: '',  // 皇霆 IG 帳號網址
+  website: 'https://www.resarah.com',    // 官網網址
+  // 三支短片：src 放影片檔（例如 video/hardware.mp4），poster 放封面圖，ig 放那一支 IG Reel 的網址
+  videos: {
+    hardware: { src: '', poster: '', ig: '' },
+    qc:       { src: '', poster: '', ig: '' },
+    sample:   { src: '', poster: '', ig: '' }
+  }
+};
+var OPTIONS = {
+  items: ['女鞋', '包包', '皮帶', '小皮件'],
+  channels: ['官網', '蝦皮或網路平台', '實體店', '百貨專櫃', '團購', '展覽或市集', '還沒開始賣', '其他'],
+  way: ['完全自主開發', '現有款小幅修改', '現有款直接做', '還不確定'],
+  provide: ['只有商品', '商品加設計圖', '照片加設計圖', '只有設計圖', '只有照片'],
+  qty: ['300 以下', '300～499', '500～999', '1,000 以上', '還在估算'],
+  place: ['台灣', '大陸', '聽你們建議'],
+  worries: ['怕撞款或被以圖搜圖', '需要自己的五金或配件', '需要品牌標'],
+  kind: ['公司', '個人']
+};
+
+/* 廣告追蹤：有填編號才載入 */
+(function () {
+  if (CONFIG.fbPixel) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', CONFIG.fbPixel); fbq('track', 'PageView');
+  }
+  if (CONFIG.gtag) {
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(CONFIG.gtag); document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date()); gtag('config', CONFIG.gtag);
+  }
+})();
+function trackLead() {
+  try { if (window.fbq) fbq('track', 'Lead'); } catch (e) {}
+  try { if (window.gtag && CONFIG.gadsLead) gtag('event', 'conversion', { send_to: CONFIG.gadsLead }); } catch (e) {}
+}
+
+/* 瀏覽紀錄：記下這位訪客看到哪裡、點了什麼、填到第幾步，離開時送一次（不記個人資料） */
+var visit = { type: 'visit', vid: (Date.now().toString(36) + Math.random().toString(36).slice(2, 10)).slice(0, 20),
+  seen: [], faq: [], clicks: [], step: 0, leadId: '', start: Date.now(), mobile: window.innerWidth < 760 };
+(function () {
+  var q = new URLSearchParams(location.search);
+  ['utm_source', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q.get(k)) visit[k] = q.get(k); });
+  if (!visit.utm_source && q.get('fbclid')) visit.utm_source = 'facebook';
+  if (!visit.utm_source && q.get('gclid')) visit.utm_source = 'google';
+  if (!visit.utm_source && document.referrer) { try { visit.utm_source = new URL(document.referrer).hostname; } catch (e) {} }
+  var targets = Array.prototype.slice.call(document.querySelectorAll('#top, main > section[id]'));
+  if ('IntersectionObserver' in window) {
+    var seenIo = new IntersectionObserver(function (list) {
+      list.forEach(function (en) { if (en.isIntersecting && visit.seen.indexOf(en.target.id) < 0) visit.seen.push(en.target.id); });
+    }, { rootMargin: '-45% 0px -45% 0px' });  // 段落經過畫面正中間才算看過（很長的段落也算得到）
+    targets.forEach(function (t) { seenIo.observe(t); });
+  }
+  // 只記客人自己點開的題目（預設就展開的那題不算）
+  document.querySelectorAll('#faq summary').forEach(function (s) {
+    s.addEventListener('click', function () {
+      var t = s.textContent.trim();
+      if (!s.parentNode.open && visit.faq.indexOf(t) < 0) visit.faq.push(t);
+    });
+  });
+  document.querySelectorAll('[data-openfaq]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var d = document.querySelector(a.getAttribute('href')), t = d && d.querySelector('summary').textContent.trim();
+      if (t && visit.faq.indexOf(t) < 0) visit.faq.push(t);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('.btn, .play, .textlink, .tabs a, .have label');
+    if (!el) return;
+    var t = el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30);
+    if (t && visit.clicks.length < 30) visit.clicks.push(t);
+  });
+  function flush() {
+    if (!CONFIG.endpoint || !navigator.sendBeacon) return;
+    var body = Object.assign({}, visit, { seconds: Math.round((Date.now() - visit.start) / 1000) });
+    delete body.start;
+    navigator.sendBeacon(CONFIG.endpoint, new Blob([JSON.stringify(body)], { type: 'text/plain;charset=utf-8' }));
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flush(); });
+  window.addEventListener('pagehide', flush);
+})();
+
+/* 頁尾的 IG、官網：有填網址才顯示 */
+[['linkIg', CONFIG.instagram], ['linkWeb', CONFIG.website]].forEach(function (x) { if (x[1]) { var a = document.getElementById(x[0]); a.href = x[1]; a.hidden = false; } });
+/* LINE 按鈕：還沒設定連結就帶到表單 */
+document.querySelectorAll('[data-line]').forEach(function (a) {
+  if (CONFIG.line) { a.href = CONFIG.line; a.target = '_blank'; a.rel = 'noopener'; }
+});
+
+/* 短片：有影片檔就在頁面裡播；沒有就顯示要拍什麼 */
+document.querySelectorAll('[data-clip]').forEach(function (box) {
+  var v = (CONFIG.videos || {})[box.getAttribute('data-clip')] || {};
+  var label = box.getAttribute('data-label'), after = box.querySelector('.after');
+  var frame = document.createElement('div'); frame.className = 'frame';
+  var igOnly = !v.src && !!v.ig;  // 只有 IG 連結：主按鈕直接連到那一支 Reel
+  if (v.src) {
+    frame.innerHTML = '<video muted playsinline preload="none"' + (v.poster ? ' poster="' + v.poster + '"' : '') + ' src="' + v.src + '"></video>';
+  } else if (igOnly && v.poster) {
+    frame.innerHTML = '<img src="' + v.poster + '" alt="" style="width:100%;height:100%;object-fit:cover">';
+  } else {
+    frame.innerHTML = '<div class="ph"><b>影片：' + label.replace(/^看/, '') + '</b>' + box.getAttribute('data-shot') + '</div>';
+  }
+  var play;
+  if (igOnly) {
+    play = document.createElement('a'); play.href = v.ig; play.target = '_blank'; play.rel = 'noopener';
+    play.textContent = '到 IG ' + label;
+  } else {
+    play = document.createElement('button'); play.type = 'button'; play.textContent = label;
+    play.onclick = function () {
+      var video = frame.querySelector('video');
+      if (!video) return;
+      box.classList.add('playing'); video.controls = true; video.play();
+    };
+  }
+  play.className = 'play'; play.style.textDecoration = 'none';
+  frame.appendChild(play);
+  var sub = document.createElement('div'); sub.className = 'sub'; sub.textContent = (v.src ? '字幕：' : '重點：') + box.getAttribute('data-sub');
+  box.insertBefore(sub, after); box.insertBefore(frame, sub);
+  if (v.ig && !igOnly) {
+    var ig = document.createElement('a'); ig.className = 'textlink'; ig.href = v.ig; ig.target = '_blank'; ig.rel = 'noopener';
+    ig.textContent = '到 IG 看完整' + label.replace(/^看/, '');
+    after.appendChild(ig);
+  }
+});
+/* 點「看專屬五金常見問題」時，順便把那一題打開 */
+document.querySelectorAll('[data-openfaq]').forEach(function (a) {
+  a.addEventListener('click', function () { var d = document.querySelector(a.getAttribute('href')); if (d) d.open = true; });
+});
+/* 你手上有什麼：選了就出現準備提示 */
+document.querySelectorAll('[name="have"]').forEach(function (r) {
+  r.addEventListener('change', function () {
+    document.querySelectorAll('#have .tip').forEach(function (t) {
+      var k = t.getAttribute('data-tip'); t.classList.toggle('on', k === r.value || k === 'any');
+    });
+  });
+});
+
+/* 往下滑時一格一格浮現；上方分頁跟著亮 */
+var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (list) {
+  list.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+}, { threshold: .12 }) : null;
+document.querySelectorAll('.reveal').forEach(function (el) { if (io) io.observe(el); else el.classList.add('in'); });
+var tabLinks = Array.prototype.slice.call(document.querySelectorAll('.tabs a'));
+var dock = document.getElementById('dock');
+function onScroll() {
+  var y = window.scrollY + 90, current = '';
+  tabLinks.forEach(function (a) { var t = document.querySelector(a.getAttribute('href')); if (t && t.offsetTop <= y) current = a.getAttribute('href'); });
+  tabLinks.forEach(function (a) {
+    var on = a.getAttribute('href') === current;
+    if (on && !a.classList.contains('on')) { var bar = a.parentNode; bar.scrollLeft = a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2; }
+    a.classList.toggle('on', on);
+  });
+  var join = document.getElementById('join').getBoundingClientRect();
+  dock.classList.toggle('show', window.scrollY > window.innerHeight * .6 && (join.top > window.innerHeight || join.bottom < 0));
+}
+window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* ===== 需求表 ===== */
+function esc(v) { return String(v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+document.querySelectorAll('.pills[data-name]').forEach(function (box) {
+  var name = box.getAttribute('data-name'), multi = box.hasAttribute('data-multi');
+  box.innerHTML = OPTIONS[name].map(function (o) {
+    return '<label><input type="' + (multi ? 'checkbox' : 'radio') + '" name="' + name + '" value="' + esc(o) + '"><span>' + esc(o) + '</span></label>';
+  }).join('');
+});
+(function fillMonths() {
+  var sel = document.getElementById('launch'), d = new Date(), html = '<option value="">請選擇</option><option value="還沒決定">還沒決定</option>';
+  for (var i = 1; i <= 24; i++) {
+    var m = new Date(d.getFullYear(), d.getMonth() + i, 1);
+    var v = m.getFullYear() + '-' + ('0' + (m.getMonth() + 1)).slice(-2);
+    html += '<option value="' + v + '">' + m.getFullYear() + ' 年 ' + (m.getMonth() + 1) + ' 月</option>';
+  }
+  sel.innerHTML = html; document.getElementById('calcMonth').innerHTML = html;
+})();
+/* 反推：只用頁面上寫的天數。第一版樣最長 30 天＋兩次修改 20 天＋首單生產最長 70 天；建議再多留時間，抓半年前開始 */
+var PLAN = { sample: 30, fixes: 20, make: 70 };
+function dayText(d) { return d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月' + (d.getDate() <= 10 ? '上旬' : d.getDate() <= 20 ? '中旬' : '下旬'); }
+function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+function planHtml(v) {
+  var m = /^(\d{4})-(\d{2})$/.exec(v || ''), now = new Date();
+  if (!v) return '';
+  var foot = '<div class="hint">用一般天數估算，抓兩次修改，不是交期承諾。訂做材料、開模，或遇到長假，要另外加時間。</div>';
+  var li = function (a, d) { return '<li><span>' + a + '</span><b>' + d + '</b></li>'; };
+  if (!m) {
+    return '<div class="back">還沒決定也沒關係。<b>如果今天就開始：</b><ul>' + li('第一版樣', dayText(addDays(now, PLAN.sample))) +
+      li('確認樣', dayText(addDays(now, PLAN.sample + PLAN.fixes))) + li('首單生產完成，大約', dayText(addDays(now, PLAN.sample + PLAN.fixes + PLAN.make))) + '</ul>' + foot + '</div>';
+  }
+  var on = new Date(+m[1], +m[2] - 1, 1), start = new Date(+m[1], +m[2] - 7, 1);
+  var make = addDays(on, -PLAN.make), latest = addDays(make, -PLAN.sample - PLAN.fixes);
+  if (latest < now) return '<div class="back"><b>用一般時程，時間不太夠。</b>可以延後上架，或從現有款小改、直接做，我們一起看。<ul>' +
+    li('從今天開始，大約完成', dayText(addDays(now, PLAN.sample + PLAN.fixes + PLAN.make))) + '</ul>' + foot + '</div>';
+  var say = start <= now ? '<b>現在就該開始了。</b>越早確認款式，越有時間修改。你準備好了嗎？'
+    : '<b>時間還夠。</b>可以先準備參考圖和想保留的細節。你準備好了嗎？';
+  return '<div class="back">' + say + '<ul>' + li('建議開始開發', start <= now ? '現在' : dayText(start)) + li('最晚開始打樣', dayText(latest)) + li('最晚開始生產', dayText(make)) +
+    li('上架', +m[1] + ' 年 ' + +m[2] + ' 月') + '</ul>' + foot + '</div>';
+}
+document.getElementById('calcMonth').onchange = function () {
+  document.getElementById('calcOut').innerHTML = planHtml(this.value);
+  var l = document.getElementById('launch'); l.value = this.value; l.onchange();  // 上面選過，需求表就自動帶入
+};
+document.getElementById('launch').onchange = function () {
+  document.getElementById('launchNote').innerHTML = planHtml(this.value);
+};
+document.getElementById('priceUndecided').onchange = function () { var i = document.getElementById('price'); i.disabled = this.checked; if (this.checked) i.value = ''; };
+document.querySelector('[data-name="qty"]').addEventListener('change', function () {
+  var v = (document.querySelector('[name="qty"]:checked') || {}).value;
+  document.getElementById('qtyNote').innerHTML = v === '300 以下' ? '<div class="note warn">少量可以討論。數量低於 300 件時，開發費需另外支付。</div>' : '';
+});
+document.querySelector('[data-name="kind"]').addEventListener('change', function () {
+  document.getElementById('companyBox').hidden = (document.querySelector('[name="kind"]:checked') || {}).value !== '公司';
+});
+// 改了哪一格，那一格的紅字就先拿掉
+['input', 'change'].forEach(function (ev) {
+  document.getElementById('formBox').addEventListener(ev, function (e) {
+    var f = e.target.closest('[data-f]');
+    if (!f || !f.classList.contains('bad')) return;
+    f.classList.remove('bad'); var box = f.querySelector('.err'); if (box) box.textContent = '';
+  });
+});
+// 統一編號檢查碼：亂打的號碼送不出去
+function taxOk(v) {
+  if (!/^\d{8}$/.test(v) || v === '00000000') return false;
+  var sum = [1, 2, 1, 2, 1, 2, 4, 1].reduce(function (s, w, i) { var p = v[i] * w; return s + Math.floor(p / 10) + p % 10; }, 0);
+  return sum % 5 === 0 || (v[6] === '7' && (sum + 1) % 5 === 0);
+}
+function values(form, name) { return Array.prototype.map.call(form.querySelectorAll('[name="' + name + '"]:checked'), function (i) { return i.value; }); }
+function showErrors(form, fields) {
+  form.querySelectorAll('[data-f]').forEach(function (f) {
+    var key = f.getAttribute('data-f'), msg = fields && fields[key];
+    f.classList.toggle('bad', !!msg);
+    var box = f.querySelector('.err'); if (box) box.textContent = msg || '';
+  });
+}
+function utm() {
+  var q = new URLSearchParams(location.search), keep = {};
+  ['utm_source', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q.get(k)) keep[k] = q.get(k); });
+  if (!keep.utm_source && q.get('fbclid')) keep.utm_source = 'facebook';
+  if (!keep.utm_source && q.get('gclid')) keep.utm_source = 'google';
+  return keep;
+}
+function send(body) {
+  if (!CONFIG.endpoint) {  // 預覽用：還沒接上貿易 App 時假裝成功
+    return new Promise(function (r) { setTimeout(function () { r(body.step === 2 ? { ok: true } : { ok: true, leadId: 'Q00000000', key: 'demo' }); }, 500); });
+  }
+  return fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
+    .then(function (r) { return r.json(); })
+    .catch(function () { return { ok: false, error: '網路不穩，請再送一次，或直接加 LINE 聯絡我們。' }; });
+}
+var lead = null;
+var f1 = document.getElementById('f1'), f2 = document.getElementById('f2');
+f1.onsubmit = function (e) {
+  e.preventDefault();
+  var g = function (id) { return document.getElementById(id).value.trim(); };
+  var undecided = document.getElementById('priceUndecided').checked;
+  var body = Object.assign({ step: 1, items: values(f1, 'items'), price: undecided ? '還沒決定' : g('price'), launch: g('launch'), kind: values(f1, 'kind')[0] || '', company: g('company'), taxId: g('taxId'), name: g('name'), phone: g('phone'),
+    line: g('line'), email: g('email'), website: f1.querySelector('[name="website"]').value, page: location.href.slice(0, 300) }, utm());
+  var err = {};
+  if (!body.items.length) err.items = '請至少選一種。';
+  if (!undecided && !/^\d{2,6}$/.test(body.price.replace(/[,，元\s]/g, ''))) err.price = '請填數字，例如 2980；還沒決定就勾「還沒決定」。';
+  if (!body.kind) err.kind = '請選公司或個人。';
+  if (body.kind === '公司' && !body.company) err.company = '請填公司名稱。';
+  if (body.kind === '公司' && !taxOk(body.taxId)) err.taxId = '統一編號不對，請再看一下這 8 碼。';
+  if (body.name.length < 2 || !/[^\d\s]/.test(body.name)) err.name = '請告訴我們怎麼稱呼您，例如王小姐。';
+  if (!body.launch) err.launch = '請選希望上架的年月，還沒決定也可以選。';
+  if (!/^(09\d{8}|\+?\d{8,15}|9\d{8})$/.test(body.phone.replace(/[\s\-()（）]/g, ''))) err.phone = '台灣手機是 09 開頭 10 碼，海外請加 +國碼。';
+  showErrors(f1, err);
+  var msg = document.getElementById('msg1');
+  if (Object.keys(err).length) { msg.innerHTML = '<div class="note ng">有 ' + Object.keys(err).length + ' 個地方要再看一下。</div>'; f1.querySelector('.bad').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  var go = document.getElementById('go1'); go.disabled = true; go.textContent = '送出中…'; msg.innerHTML = '';
+  send(body).then(function (r) {
+    go.disabled = false; go.textContent = '送出合作需求';
+    if (!r.ok) { showErrors(f1, r.fields); msg.innerHTML = '<div class="note ng">' + esc(r.error || '沒有送出，請再試一次。') + '</div>'; return; }
+    lead = r; trackLead(); visit.step = 1; visit.leadId = r.leadId || '';
+    f1.hidden = true; f2.hidden = false;
+    document.getElementById('bar2').classList.add('on');
+    document.getElementById('formBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+};
+/* 參考照片：先在手機上縮小 */
+var photoData = [];
+document.getElementById('photos').onchange = function () {
+  var files = Array.prototype.slice.call(this.files || [], 0, 5);
+  photoData = []; var thumbs = document.getElementById('thumbs'); thumbs.innerHTML = '';
+  files.forEach(function (file) {
+    var url = URL.createObjectURL(file), img = new Image();
+    img.onload = function () {
+      var k = Math.min(1, 1000 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+      var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+      var data = c.toDataURL('image/jpeg', .78); photoData.push(data);
+      var t = new Image(); t.src = data; thumbs.appendChild(t); URL.revokeObjectURL(url);
+    };
+    img.src = url;
+  });
+};
+f2.onsubmit = function (e) {
+  e.preventDefault();
+  var g = function (id) { return document.getElementById(id).value.trim(); };
+  var one = function (n) { return values(f2, n)[0] || ''; };
+  var body = { step: 2, leadId: lead && lead.leadId, key: lead && lead.key, brand: g('brand'),
+    channels: values(f2, 'channels'), way: one('way'), provide: one('provide'), qty: one('qty'), place: one('place'), worries: values(f2, 'worries'),
+    note: g('note'), photos: photoData.slice(0, 5) };
+  var err = {};
+  if (!body.brand) err.brand = '還沒取名可以寫「還沒決定」。';
+  if (!body.channels.length) err.channels = '請至少選一個。';
+  ['way', 'provide', 'qty', 'place'].forEach(function (k) { if (!body[k]) err[k] = '請選一個。'; });
+  showErrors(f2, err);
+  var msg = document.getElementById('msg2');
+  if (Object.keys(err).length) { msg.innerHTML = '<div class="note ng">有 ' + Object.keys(err).length + ' 個地方要再看一下。</div>'; f2.querySelector('.bad').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  var go = document.getElementById('go2'); go.disabled = true; go.textContent = '送出中…'; msg.innerHTML = '';
+  send(body).then(function (r) {
+    go.disabled = false; go.textContent = '送出完整資料';
+    if (!r.ok) { showErrors(f2, r.fields); msg.innerHTML = '<div class="note ng">' + esc(r.error || '沒有送出，請再試一次。') + '</div>'; return; }
+    visit.step = 2; finish(body);
+  });
+};
+document.getElementById('skip2').onclick = function () { finish(null); };
+// 資料齊了才提預估價格；缺什麼就說缺什麼
+function finish(body) {
+  if (body) {
+    var miss = [];
+    if (!body.channels.some(function (c) { return c !== '還沒開始賣'; })) miss.push('打算在哪裡賣');
+    if (document.getElementById('priceUndecided').checked) miss.push('建議售價');
+    if (!body.photos.length) miss.push('商品款式（照片或設計圖）');
+    document.getElementById('doneNext').innerHTML = '<div class="note ok" style="text-align:left;margin-bottom:12px">' + (miss.length
+      ? '想請我們預估價格，還需要：' + miss.join('、') + '。補齊後 7 個工作天可以給你預估價。'
+      : '我們看過資料、確認齊全後，7 個工作天可以給你預估價。') + '預估價不是最後價格，會依材料和打樣結果調整。</div>';
+  }
+  f2.hidden = true; document.getElementById('done').hidden = false;
+  document.getElementById('formBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+</script>
+</body>
+</html>

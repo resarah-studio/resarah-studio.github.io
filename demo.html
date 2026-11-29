@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>專屬進度頁示範｜皇霆鞋業</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--ink:#3E3530;--sub:#857A70;--gold:#B8955A;--gold-d:#94763F;--blush:#F3E3E1;--line:#E7DDCF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 60px}
+.banner{background:var(--gold);color:#fff;text-align:center;font-size:14px;padding:8px 12px}
+.banner a{color:#fff}
+header{padding:22px 0 8px}
+h1,h2{font-family:"Noto Serif TC",serif;margin:0;line-height:1.35}
+h1{font-size:24px}
+h2{font-size:18px;margin:24px 0 10px}
+.muted{color:var(--sub);font-size:13px}
+.ask{background:#FFF6DC;border:1px solid #F0DFA8;border-radius:14px;padding:14px 16px;margin:14px 0}
+.ask b{display:block;margin-bottom:4px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.head{display:flex;gap:12px;align-items:center}
+.pic{flex:none;width:72px;height:72px;border-radius:10px;background:linear-gradient(135deg,#EFE6DA,#E2D2BE);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--sub);text-align:center}
+.name{font-weight:700;font-size:17px}
+.bar{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:12px 0 4px}
+.bar i{height:7px;border-radius:4px;background:var(--line)}
+.bar i.on{background:var(--gold)}
+.bar i.now{background:repeating-linear-gradient(45deg,var(--gold),var(--gold) 4px,#D9C29A 4px,#D9C29A 8px)}
+.lbl{display:grid;grid-template-columns:repeat(7,1fr);font-size:11px;color:var(--sub);text-align:center}
+.row{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.row b{text-align:right}
+.log{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--blush)}
+.log li{position:relative;padding:0 0 14px 10px;font-size:14px}
+.log li::before{content:"";position:absolute;left:-23px;top:7px;width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.log .when{font-size:12px;color:var(--sub)}
+.tag{display:inline-block;font-size:12px;border-radius:999px;padding:1px 9px;background:var(--blush);color:#8E5B57}
+.tag.ok{background:#EAF3EA;color:#4F7D4F}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border-radius:12px;overflow:hidden}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--blush)}
+.btn{display:block;text-align:center;margin-top:20px;background:#06C755;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:13px}
+.back{display:block;text-align:center;margin-top:12px;color:var(--gold-d)}
+footer{text-align:center;color:var(--sub);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<div style="background:#3E3530;color:#fff;text-align:center;font-size:13px;padding:6px 12px">測試中，尚未正式開放</div>
+<div class="banner">這是示範畫面，資料都是假的。<a href="index.html#together">回招商頁</a></div>
+<div class="wrap">
+  <header>
+    <p class="muted">皇霆鞋業｜專屬進度頁</p>
+    <h1>你的品牌 開發與生產進度</h1>
+    <p class="muted">最後更新：11 月 27 日 10:20｜由皇霆更新</p>
+  </header>
+
+  <div class="ask"><b>待你回覆</b>第一版樣已寄出。收到後請試穿，回覆版型與鬆緊。</div>
+
+  <h2>你的款式</h2>
+  <div class="card">
+    <div class="head"><div class="pic">款式<br>照片</div><div><div class="name">中跟瑪莉珍鞋</div><div class="muted">第一款｜數量 500 雙</div></div></div>
+    <div class="bar"><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i><i></i><i></i></div>
+    <div class="lbl"><span>詢價</span><span>報價</span><span>打樣</span><span>確認樣</span><span>大貨</span><span>驗貨</span><span>出貨</span></div>
+    <div class="row"><span>待你回覆</span><b>試穿第一版樣，回覆版型與鬆緊</b></div>
+    <div class="row"><span>皇霆下一步</span><b>收到回覆後確認修樣內容</b></div>
+    <div class="row"><span>預計日期</span><b>第二版樣：12 月 20 日</b></div>
+  </div>
+  <div class="card">
+    <div class="head"><div class="pic">款式<br>照片</div><div><div class="name">皮質眼鏡袋</div><div class="muted">第二款｜數量 300 個</div></div></div>
+    <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i></div>
+    <div class="lbl"><span>詢價</span><span>報價</span><span>打樣</span><span>確認樣</span><span>大貨</span><span>驗貨</span><span>出貨</span></div>
+    <div class="row"><span>現在</span><b>大貨生產中</b></div>
+    <div class="row"><span>預計到你手上</span><b>1 月 15 日</b></div>
+  </div>
+
+  <h2>最近的往來</h2>
+  <ul class="log">
+    <li><div class="when">11 月 27 日｜皇霆</div>第一版樣已寄出，順豐單號已更新在下方。<span class="tag">等你回覆</span></li>
+    <li><div class="when">11 月 24 日｜皇霆</div>鞋口線條依你的意見降低 3mm，已改在第一版樣上。<span class="tag ok">已完成</span></li>
+    <li><div class="when">11 月 20 日｜你和皇霆</div>確認材料：霧面小羊皮，五金改霧金色。<span class="tag ok">已確認</span></li>
+  </ul>
+
+  <h2>修改紀錄</h2>
+  <table>
+    <thead><tr><th>版次</th><th>修改的地方</th><th>狀態</th></tr></thead>
+    <tbody>
+      <tr><td>初樣</td><td>鞋口線條降低 3mm</td><td><span class="tag ok">已改善</span></td></tr>
+      <tr><td>初樣</td><td>五金改霧金色</td><td><span class="tag ok">已改善</span></td></tr>
+      <tr><td>第 2 版</td><td>鞋口放寬</td><td><span class="tag">待試穿確認</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>寄送</h2>
+  <div class="card">
+    <div class="row" style="border-top:0"><span>第一版樣</span><b>順豐 SF1234567890</b></div>
+    <div class="row"><span>寄出</span><b>11 月 27 日</b></div>
+    <div class="row"><span>預計到</span><b>3 天內</b></div>
+  </div>
+
+  <a class="btn" href="index.html#join">回招商頁・填寫需求</a>
+  <a class="back" href="index.html#together">回招商頁</a>
+  <footer>皇霆鞋業｜女鞋・包包・皮帶・小皮件 品牌開發與代工</footer>
+</div>
+</body>
+</html>
