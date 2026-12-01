@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>皇霆鞋業｜女鞋、包包、皮帶與小皮件開發代工</title>
-<meta name="description" content="陪你把想法做成自己的商品。皇霆鞋業提供女鞋、包包、皮帶與小皮件的品牌開發與代工，從你的售價和上架時間往回推，建議材料與做法。">
+<meta name="description" content="陪你把想法做成自己的商品。皇霆鞋業提供女鞋、包包、皮帶與小皮件的品牌開發與代工，從自主開發、調整現有款，到少量試賣，選擇適合的合作方式。">
 <meta property="og:title" content="皇霆鞋業｜陪你把想法做成自己的商品">
-<meta property="og:description" content="女鞋、包包、皮帶與小皮件開發代工。每款 300 件起，台灣驗貨。">
+<meta property="og:description" content="女鞋、包包、皮帶與小皮件開發代工。自主開發、調整現有款、少量試賣，三種合作方式。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
@@ -196,281 +196,351 @@ footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
   .dock .btn{flex:0 0 240px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+/* 第五版：合作方式卡、路線流程、試算 */
+[hidden]{display:none!important}
+.doors{display:grid;gap:12px;margin:18px 0}
+.door{display:block;width:100%;padding:0;text-align:left;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer}
+.door .shot{margin:0;border-radius:0}.door .shot .cap{display:block}
+.door-t{display:block;padding:12px 16px}.door-t b{display:block;font-family:"Noto Serif TC",serif;font-size:18px}
+.go{color:var(--gold-d);font-size:15px}.go::after{content:" →"}
+.pts{margin:0 0 14px;padding-left:1.2em}.pts li{margin-bottom:4px}
+.way.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.brandline{margin-top:22px}
+.seg{display:flex;gap:6px;margin:0 0 14px}
+.seg button{flex:1;min-height:46px;padding:6px 4px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:15px;line-height:1.35;cursor:pointer}
+.seg button.on{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:700}
+.seg.small{margin:10px 0}
+.vflow{border-left:2px solid var(--blush-d);margin-left:14px;padding-left:22px}
+.vflow>details{position:relative}
+.vflow>details>summary{padding-left:14px}
+.vflow summary i{position:absolute;left:-37px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#fff;font-style:normal;font-size:14px;display:flex;align-items:center;justify-content:center}
+.next{margin:12px 0 0;color:var(--gold-d);font-weight:700;font-size:15px}
+.hflow{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:10px 2px;-webkit-overflow-scrolling:touch}
+.hflow button{flex:0 0 112px;min-height:64px;padding:8px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:14px;line-height:1.4;cursor:pointer}
+.hflow button b{display:block}.hflow button.on{border-color:var(--gold);background:#FFF9F0;box-shadow:0 0 0 1px var(--gold)}
+.hflow em{flex:none;color:var(--gold);font-style:normal}
+.logo-box{background:var(--bg);border-radius:12px;padding:14px;margin:8px 0}
+.logo-box b.t{display:block;font-family:"Noto Serif TC",serif;font-size:17px;margin-bottom:4px}
+.logo-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.logo-grid div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;line-height:1.5}
+.logo-grid b{display:block}
+.two>.field{min-width:0}
+.mat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.mat.hit{border-color:var(--gold)}.mat b{margin-right:6px}
+.mat .tag{display:inline-block;font-size:12px;background:var(--blush);color:#8E5B57;border-radius:999px;padding:1px 8px;margin-right:4px}
+.back li span{flex:1 1 auto;min-width:0}.back li b{flex:none;max-width:66%;text-align:right}
+.bigcost{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:700;color:var(--gold-d)}
+.demo-bar{background:#B9473F;color:#fff;text-align:center;font-size:14px;font-weight:700;padding:8px 12px}
+.qid{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:700;color:var(--gold-d);letter-spacing:.04em}
+.swatch{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+@media (min-width:760px){.doors{grid-template-columns:1fr 1fr}}
+.matnote{margin-bottom:12px}
 </style>
 </head>
 <body>
 <div style="background:#3E3530;color:#fff;text-align:center;font-size:13px;padding:6px 12px">測試中，尚未正式開放</div>
 
+<div class="demo-bar" id="demoBar" hidden>展示模式：可以試填，資料不會送出，也不會產生需求編號</div>
 <nav class="tabs" aria-label="頁面分段"><div class="in">
   <span class="logo">皇霆鞋業</span>
   <a href="#about">我們是誰</a>
   <a href="#ways">合作方式</a>
-  <a href="#timeline">時程</a>
+  <a href="#route">流程</a>
+  <a href="#timeline">時程試算</a>
   <a href="#pricing">費用</a>
+  <a href="#materials">材料</a>
   <a href="#faq">常見問題</a>
   <a href="#join">填需求</a>
 </div></nav>
 
-<!-- 封面：一進來就看到做什麼、起訂量、交期 -->
+<!-- 封面 -->
 <header class="cover" id="top">
   <div class="shot r45" data-photo="cover"><div class="cap"><b>照片：工作桌上的皮料、紙版與師傅的手</b>俯拍，自然光，看得到皮料紋理和五金</div></div>
   <div class="text">
-    <p class="kicker">皇霆鞋業｜女鞋、包包、皮帶與小皮件開發代工</p>
+    <p class="kicker">女鞋、包包、皮帶與小皮件開發代工</p>
     <h1>陪你把想法<br>做成自己的商品</h1>
-    <div class="facts"><span><b>每款 300 件起</b></span><span><b>第一版樣 20～30 天</b></span></div>
+    <p class="sub">從自主開發、調整現有款，到少量試賣，可以依照商品方向、首批數量與上架時間，選擇適合的合作方式。</p>
     <div class="cta">
-      <a class="btn" href="#timeline">看時程與費用</a>
-      <a class="btn line" data-line href="#join">加 LINE 問我的款</a>
+      <a class="btn" href="#ways">看三種合作方式</a>
+      <a class="btn line" data-line href="#join">加 LINE 聊合作需求</a>
     </div>
   </div>
 </header>
 
 <main>
-<!-- 怎麼開始＋反推法 -->
-<section class="scene reveal" id="story"><div class="wrap">
-  <p class="kicker">怎麼開始</p>
-  <h2>什麼時候該開始？<br>我們幫你往回算</h2>
-  <p class="lead">不是跟你要資料，是陪你算：想在那個時間、用那個價格賣，現在該動哪一步。你準備好了嗎？</p>
-  <div class="flow">
-    <div class="step"><b>你想賣的價格＋上架時間</b></div>
-    <div class="arrow">↓</div>
-    <div class="step"><b>往回推出合理的成本與時程</b><br><span class="muted">材料要現貨還是訂做、要不要開模</span></div>
-    <div class="arrow">↓</div>
-    <div class="step gold"><b>建議你的材料、做法與包裝</b></div>
-  </div>
-  <p class="muted">從你的賣價出發，不是先報價再讓你想辦法賣。還沒決定也可以先聊。</p>
-  <div class="have" id="calc">
-    <div class="q">你希望什麼時候上架？</div>
-    <select id="calcMonth" aria-label="希望上架的年月"></select>
-    <div id="calcOut" aria-live="polite"></div>
-  </div>
-</div></section>
-
 <!-- 我們是誰 -->
 <section class="scene reveal" id="about"><div class="wrap">
-  <div class="shot r43 bleed" data-photo="about"><div class="cap"><b>照片：台灣工作現場，看得出在做哪一道工序</b>中景，師傅正在工作</div></div>
   <p class="kicker">我們是誰</p>
-  <h2>從一張紙版，<br>到一整批出貨</h2>
-  <p>皇霆鞋業做女鞋、包包、皮帶與小皮件的開發代工。紙版、楦頭、選料、打樣、量產到驗貨，一路陪品牌把一款商品做出來。</p>
-  <div class="shot r43" data-photo="about2"><div class="cap"><b>照片：同一款自有示範品的紙版與初版樣</b>圖說：師傅比對紙版與初版樣，確認鞋口線條（依實際動作改字）</div></div>
+  <h2>從台灣製鞋工廠，<br>到自己的婚鞋品牌</h2>
+  <p>從父親在台灣經營的製鞋工廠起家，製鞋的手藝與經驗延續到第二代。台灣有自家工廠，在中國大陸也有長期配合的固定工廠夥伴。依款式、材料與工藝，安排擅長的工廠製作，協助品牌和店家把商品做出來。</p>
+  <p>自有婚鞋品牌 ReSarah 經營十多年。從開發鞋款到門市試穿，消費者的回饋一直是調整商品的依據。一雙鞋好不好走、哪些細節會影響使用，常常要實際試過才看得出來。這些第一線經驗，也會帶進選料、打樣和修改。</p>
+  <p>正在找固定配合的工廠，或想為下一款商品找新的製作夥伴，可以先看看三種合作方式。</p>
+  <div class="doors">
+    <button type="button" class="door" id="doorFactory" aria-expanded="false" aria-controls="factoryClip">
+      <span class="shot r43" data-photo="factory"><span class="cap"><b>照片：台灣工作現場</b>看得出在做哪一道工序</span></span>
+      <span class="door-t"><b>台灣製鞋工廠</b><span class="go">看工廠製作現場</span></span>
+    </button>
+    <a class="door" href="https://www.instagram.com/resarah_wedding_shoes/" target="_blank" rel="noopener">
+      <span class="shot r43" data-photo="store"><span class="cap"><b>照片：ReSarah 門市</b>客人試穿區或陳列</span></span>
+      <span class="door-t"><b>ReSarah 門市</b><span class="go">看 ReSarah 的品牌日常</span></span>
+    </a>
+  </div>
+  <div id="factoryClip" hidden><div class="clip" data-clip="factory" data-label="看工廠製作現場" data-sub="實際工序短片。" data-shot="台灣工廠實際工序（6～12 秒）"><div class="after"></div></div></div>
 </div></section>
 
 <!-- 三種合作方式 -->
 <section class="scene reveal" id="ways"><div class="wrap">
   <p class="kicker">合作方式</p>
-  <h2>三種方式，<br>選一條路開始</h2>
-  <div class="card"><h3>完全自主開發</h3><p>從你的設計與需求，評估材料、五金和結構怎麼做。</p></div>
-  <div class="card"><h3>現有款小幅修改</h3><p>從我們的現有款出發，確認哪些細節能調整。可以改到什麼程度，電話裡一起討論。</p></div>
-  <div class="card"><h3>現有款直接做</h3><p>從現有款選擇，確認後安排生產。</p></div>
-  <p class="muted">開發費依項目估算，有量產就不收。</p>
+  <h2>三種合作方式，<br>先選最接近的一種</h2>
+  <p class="muted">點進去就能看到那條路線的流程，時程試算也會自動帶入。</p>
+  <div class="card way" data-card="dev">
+    <h3>完全自主開發</h3>
+    <p>從一張紙版開始，做出符合品牌定位的款式。適合已有明確客群、粉絲或款式方向的品牌與創作者。</p>
+    <ul class="pts"><li><b>每款 300 雙／件起。</b>同一款的顏色和尺寸可以自行搭配，合計 300 即可。</li><li>從零開發，第一版樣製作約 <b>20～30 天</b>，另加空運約 4 天。</li><li>首批生產約 <b>45～55 天</b>，運輸時間另外加。</li></ul><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+    <a class="btn block" href="#route" data-way="dev">看自主開發流程與時程</a>
+  </div>
+  <div class="card way" data-card="tweak">
+    <h3>現有款小幅調整</h3>
+    <p>沿用現有款的基礎，調整做得出品牌差異的細節。適合商品方向明確，希望縮短開發時間的品牌或店家。</p>
+    <ul class="pts"><li>起訂量<b>可以低於 300</b>，實際數量依款式而定；開發成本及開發時間也低於完全自主開發。</li><li>修改內容確認後，第一版樣製作約 10 天，加空運約 4 天，<b>約 14 天到手</b>。</li><li>首批生產天數依品項確認，運輸時間另外加。</li></ul><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+    <a class="btn block" href="#route" data-way="tweak">看可調整的細節與時程</a>
+  </div>
+  <div class="card way" data-card="ready">
+    <h3>現有款直接做</h3>
+    <p>適合先少量試賣，或替店裡補一款好搭的商品。</p>
+    <ul class="pts"><li>女鞋<b>每色 15 雙、每款合計 30 雙起</b>。其他品項依款式確認。</li><li>首批生產約 <b>25 天</b>，運輸時間另外加。</li></ul><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+    <a class="btn block" href="#route" data-way="ready">看選款方式與到貨時間</a>
+  </div>
+  <div class="brandline">
+    <div class="shot r43" data-photo="brand"><div class="cap"><b>照片：品牌成品示意</b>鞋墊標、包袋標、盒子與收納袋（自有品牌素材）</div></div>
+    <p><b>三種方式都能規劃品牌標示。</b>鞋墊、包袋到包裝盒，可以選擇的位置和做法，在下面的流程裡。</p>
+  </div>
 </div></section>
 
-<!-- 你手上有什麼 -->
-<section class="scene reveal" id="bring"><div class="wrap">
-  <div class="shot r43 bleed" data-photo="bring"><div class="cap"><b>照片：自進商品、參考照片和示意設計圖並排</b>俯拍</div></div>
-  <p class="kicker">準備資料</p>
-  <h2>你手上有什麼？</h2>
-  <p>先給你手上有的資料，指出想保留和想改的地方。</p>
+<!-- 各路線流程／準備資料 -->
+<section class="scene reveal" id="route"><div class="wrap">
+  <p class="kicker">流程與準備資料</p>
+  <h2 id="routeTitle">自主開發，<br>從紙版到到貨</h2>
+  <div class="seg" role="group" aria-label="切換合作方式">
+    <button type="button" data-way="dev">自主開發</button><button type="button" data-way="tweak">小幅調整</button><button type="button" data-way="ready">現有款直接做</button>
+  </div>
+
   <div class="have" id="have">
+    <div class="q">手上有哪些款式資料？（可複選）</div>
     <div class="pills">
-      <label><input type="radio" name="have" value="item"><span>有實品</span></label>
-      <label><input type="radio" name="have" value="ref"><span>有參考圖</span></label>
-      <label><input type="radio" name="have" value="design"><span>有設計圖</span></label>
+      <label><input type="checkbox" name="have" value="實品"><span>實品</span></label>
+      <label><input type="checkbox" name="have" value="參考圖"><span>參考圖</span></label>
+      <label><input type="checkbox" name="have" value="設計圖"><span>設計圖</span></label>
+      <label><input type="checkbox" name="have" value="尺寸或規格"><span>尺寸或規格</span></label>
     </div>
-    <div class="tip" data-tip="item"><div class="note ok">有實品：拍正面、側面、底部和細節，告訴我們想保留哪裡、想改哪裡。</div></div>
-    <div class="tip" data-tip="ref"><div class="note ok">有參考圖：圈出想保留的地方，再告訴我們哪裡想改。</div></div>
-    <div class="tip" data-tip="design"><div class="note ok">有設計圖：附上尺寸和材料想法，有指定的五金也一起標出來。</div></div>
-    <div class="tip" data-tip="any" style="margin-top:10px"><a class="btn line block" data-line href="#join">加 LINE 傳參考圖</a></div>
+    <div id="haveTips" aria-live="polite"></div>
+    <p class="muted" style="margin:12px 0 0">在圖上標出想保留和想調整的地方，能讓雙方更快對齊。像是喜歡這款包的外型，但希望背帶短一點，直接在圖上標出這兩處，就能接著確認材料、尺寸與做法。</p>
   </div>
+
+  <!-- 自主開發 -->
+  <div class="panel" data-panel="dev">
+    <div class="note ok">前期最花時間的，是把對商品的想像對齊。材料、工藝、規格和可做到的驗收標準先談清楚，選定這一版要做的方案，再備料及開紙版，可以減少往返與重做。</div>
+    <p class="muted" style="margin:14px 0 10px">點開每一站，看要做的事和下一步。</p>
+    <div class="vflow">
+      <details open><summary><i>1</i>確認需求、備料與開紙版</summary><div class="ans">先確認款式、材料、工藝、規格、預算、檔期與驗收標準，再從一張紙版開始做第一版樣。
+        <div class="clip" data-clip="sample" data-label="看紙版怎麼變成樣品" data-sub="紙版 → 裁片 → 第一版樣。" data-shot="紙版、裁片、第一版樣三個畫面，每個畫面標一個階段（6～12 秒）"><div class="after"></div></div>
+        <p class="next">下一步：第一版樣製作約 20～30 天，加空運約 4 天收到。</p><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div></div></details>
+      <details><summary><i>2</i>第一版樣到手，實際試穿／試背／試用</summary><div class="ans">保留客人試用與回饋的時間。選品類看檢查項目：
+        <div class="seg small" id="trySeg" role="group" aria-label="選品類看試用重點"><button type="button" data-try="女鞋">鞋</button><button type="button" data-try="包包">包包</button><button type="button" data-try="皮帶">皮帶</button><button type="button" data-try="小皮件">小皮件</button></div>
+        <button type="button" class="btn ghost block" id="tryBtn" aria-expanded="false">看試用重點</button>
+        <div id="tryOut" hidden aria-live="polite"></div>
+        <p class="next">下一步：把試用結果整理成修改內容。</p></div></details>
+      <details id="stepFix"><summary><i>3</i>回饋後修樣</summary><div class="ans">目標在進到第四版前定案，實際版次依試用結果安排。最後由品牌方確認。<br>修改內容與材料確認後，每次修樣製作約 10 天，空運寄送約 4 天，<b>約 14 天收到</b>。收到後試用、回覆、確認好要改的地方，再開始下一次修樣。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+        <div class="hflow" id="hflow" role="group" aria-label="修樣版次，可左右滑"><button type="button" data-ver="0"><b>第一版</b>試用回饋</button><em>→</em><button type="button" data-ver="1"><b>第二版</b>依回饋修改</button><em>→</em><button type="button" data-ver="2"><b>第三版</b>有需要再修</button><em>→</em><button type="button" data-ver="3"><b>確認樣</b>定案</button></div>
+        <div id="verOut" aria-live="polite"></div></div></details>
+      <details><summary><i>4</i>做上品牌標誌、確認包裝</summary><div class="ans"><div data-logo></div><p class="next">下一步：標誌與包裝一起做進確認樣。</p></div></details>
+      <details><summary><i>5</i>簽名確認樣品、收到三成訂金</summary><div class="ans">簽名確認樣品及規格，並收到三成訂金後，才開始計算交期。自主開發首批生產約 45～55 天，運輸時間另外加。<br>確認樣製作約 10 天，加空運約 4 天收到。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>需要商品拍攝時，在需求表填上「最晚哪一天需要拍照樣」。
+        <p class="next">下一步：<a href="#join" data-shootdate>填最晚需要拍照樣的日期</a></p></div></details>
+      <details><summary><i>6</i>生產、驗貨、包裝、出貨</summary><div class="ans">依雙方確認的標準驗收。大陸生產的商品出廠前驗一次，到台灣後再驗一次，驗收後依確認方式包裝與出貨。首批生產約 45～55 天；運輸另外加：海運約 15 天、海快約 7 天、空運約 5 天。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+        <div class="clip" data-clip="qc" data-label="看現場怎麼量尺寸" data-sub="台灣驗貨現場｜核對尺寸。" data-shot="師傅拿尺核對尺寸，帶到尺、檢查部位和師傅的手（6～12 秒）"><div class="after"></div></div>
+        <p class="next">下一步：到貨，準備拍照與上架。</p></div></details>
+    </div>
+  </div>
+
+  <!-- 小幅調整 -->
+  <div class="panel" data-panel="tweak" hidden>
+    <div class="vflow">
+      <details open><summary><i>1</i>選現有款，標出想調整的地方</summary><div class="ans">在圖上標出想保留和想改的細節。可調整的範圍，依現有版型、材料與工藝確認；實際起訂量依款式與修改內容確認。<p class="next">下一步：收到可以調整的範圍與做法建議。</p></div></details>
+      <details><summary><i>2</i>確認修改內容與品牌標示</summary><div class="ans"><div data-logo></div><p class="next">下一步：修改內容確認後，開始做第一版樣。</p></div></details>
+      <details><summary><i>3</i>第一版樣到手、試用</summary><div class="ans">修改內容確認後，第一版樣製作約 10 天，加空運約 4 天，約 14 天到手。實際試穿、試背或試用，有需要再修。修改內容與材料確認後，每次修樣與確認樣都是製作約 10 天、空運約 4 天，約 14 天收到。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div><p class="next">下一步：試用後回覆修改內容，定案就做確認樣。</p></div></details>
+      <details><summary><i>4</i>簽名確認樣品、收到三成訂金</summary><div class="ans">簽名確認樣品及規格，並收到三成訂金後，才開始計算交期。首批生產天數依品項確認，運輸另外加：海運約 15 天、海快約 7 天、空運約 5 天。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div><p class="next">下一步：生產、驗貨、包裝、出貨。</p></div></details>
+    </div>
+  </div>
+
+  <!-- 現有款直接做 -->
+  <div class="panel" data-panel="ready" hidden>
+    <div class="vflow">
+      <details open><summary><i>1</i>提供類型</summary><div class="ans">說出要找的商品類型，例如「方頭低跟女鞋」或「可放 A4 的通勤包」。
+        <div class="field" style="margin:10px 0 0"><label for="readyType">要找的商品類型</label><input id="readyType" maxlength="80" placeholder="例如 方頭低跟女鞋"><div class="hint">填好會自動帶進需求表。</div></div>
+        <p class="next">下一步：依類型整理幾款可以做的現有款供挑選。</p></div></details>
+      <details><summary><i>2</i>選現有款</summary><div class="ans">從整理好的款式挑選，再確認顏色、數量與品牌標誌。<div data-logo></div><p class="next">下一步：看確認樣。</p></div></details>
+      <details><summary><i>3</i>看確認樣</summary><div class="ans">顏色與材料確認後，確認樣製作約 7 天，加空運約 4 天，約 11 天收到。收到後核對顏色、尺寸與品牌標示。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div><p class="next">下一步：樣品沒問題，就簽樣、付訂金。</p></div></details>
+      <details><summary><i>4</i>簽樣、付訂金</summary><div class="ans">簽名確認樣品及規格，並收到三成訂金後，才開始計算交期。<p class="next">下一步：開始生產。</p></div></details>
+      <details><summary><i>5</i>生產到貨</summary><div class="ans">首批生產約 25 天；運輸另外加：海運約 15 天、海快約 7 天、空運約 5 天。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div><p class="next">下一步：<a href="#timeline">選上架月份，試算什麼時候該開始</a></p></div></details>
+    </div>
+  </div>
+  <div class="cta"><a class="btn" href="#timeline">試算這條路線的時程</a><a class="btn line" data-line href="#join">加 LINE 聊合作需求</a></div>
 </div></section>
 
-<!-- 時程 -->
+<!-- 時程試算 -->
 <section class="scene reveal" id="timeline"><div class="wrap">
-  <p class="kicker">時程</p>
-  <h2>建議上架前半年<br>開始開發</h2>
-  <div class="nums3">
-    <div><b>20～30 天</b><span>第一版樣</span></div>
-    <div><b>約 10 天</b><span>後續每一版</span></div>
-    <div><b>60～70 天</b><span>首單生產</span></div>
-  </div>
-  <p>已有上架日，可以先告訴我們，一起倒排。</p>
-  <ul class="timeline">
-    <li><b>討論與反推</b><br><span class="muted">加 LINE、看資料、反推材料與做法</span></li>
-    <li><b>第一版樣</b><br><span class="muted">材料有現貨會比較快</span></li>
-    <li><b>修改</b><br><span class="muted">每版約 10 天，已含寄送；要重新訂料或開模，另外加時間</span></li>
-    <li><b>確認樣</b><br><span class="muted">你點頭了，才進生產</span></li>
-    <li><b>首單生產</b><br><span class="muted">要訂做材料或開模，會再加時間</span></li>
-    <li><b>台灣驗貨、出貨</b></li>
-  </ul>
-  <div class="clip" data-clip="sample" data-label="看紙版怎麼變成樣品" data-sub="紙版 → 裁片 → 第一版樣。" data-shot="紙版、裁片、第一版樣三個畫面，每個畫面標一個階段（6～12 秒）">
-    <div class="after"><a class="textlink" href="#pricing">看起訂量與開發費</a></div>
+  <p class="kicker">時程試算</p>
+  <h2>選上架月份，<br>看看什麼時候該開始</h2>
+  <div class="have" id="calc">
+    <div class="q">合作方式</div>
+    <div class="seg" role="group" aria-label="合作方式"><button type="button" data-way="dev">自主開發</button><button type="button" data-way="tweak">小幅調整</button><button type="button" data-way="ready">現有款直接做</button></div>
+    <div class="two">
+      <div class="field"><label for="calcItem">品類</label><select id="calcItem"></select></div>
+      <div class="field"><label for="calcMonth">希望上架月份</label><select id="calcMonth"></select></div>
+    </div>
+    <div id="devOpts" class="two">
+      <div class="field" id="fixBox"><label for="calcFix">預留修樣</label><select id="calcFix"><option value="0">不修，第一版就定案</option><option value="1">修 1 次</option><option value="2" selected>修 2 次</option></select></div>
+      <div class="field"><label for="calcTry">每次收到樣品後，試用與回覆</label><select id="calcTry"><option value="7">預留 7 天</option><option value="14" selected>預留 14 天</option><option value="21">預留 21 天</option><option value="30">預留 30 天</option></select></div>
+    </div>
+    <div class="field"><label for="calcShop">到貨後，拍照與上架準備</label><select id="calcShop"><option value="7">預留 7 天</option><option value="14" selected>預留 14 天</option><option value="30">預留 30 天</option></select></div>
+    <div id="shipOpts"><div class="q" style="margin-bottom:4px">大陸出貨的運輸方式</div>
+      <div class="seg" id="shipSeg" role="group" aria-label="運輸方式"><button type="button" data-ship="海運">海運<br>約 15 天</button><button type="button" data-ship="海快">海快<br>約 7 天</button><button type="button" data-ship="空運">空運<br>約 5 天</button></div>
+      <div class="hint">基本報價以海運計算，改海快或空運，依實際運費補差額。</div></div>
+    <div id="calcOut" aria-live="polite"></div>
   </div>
 </div></section>
 
-<!-- 費用 -->
+<!-- 費用與材料 -->
 <section class="scene reveal" id="pricing"><div class="wrap">
   <p class="kicker">費用</p>
-  <h2>開發費和單價<br>分開算</h2>
-  <div class="bignums">
-    <div class="bignum"><b>300 件</b><span>每款起訂</span></div>
-    <div class="bignum"><b>約 2 萬</b><span>開發費，依開發內容而定</span></div>
+  <h2>開發費與單價，<br>分開報清楚</h2>
+  <p>開發費依材料、工藝與樣板製作內容先報價，付款後開始開發。首批同款達 300 雙／件，已付的開發費可折抵貨款。首批未滿 300 也可以討論，報價會分開列出需支付的樣板開發費與商品單價，方便掌握首批預算，之後補單也有清楚的商品單價可參考。</p>
+  <div class="have" id="priceCalc">
+    <div class="q">從售價，算出每件目標成本</div>
+    <div class="two">
+      <div class="field"><label for="pcPrice">預計零售價</label><input id="pcPrice" inputmode="numeric" placeholder="例如 1500"></div>
+      <div class="field"><label for="pcOff">折扣</label><select id="pcOff"><option value="1">不打折</option><option value="0.95">95 折</option><option value="0.9">9 折</option><option value="0.85">85 折</option><option value="0.8">8 折</option><option value="0.75">75 折</option><option value="0.7">7 折</option><option value="0.6">6 折</option><option value="0.5">5 折</option></select></div>
+      <div class="field"><label for="pcSell">或直接填實際賣價</label><input id="pcSell" inputmode="numeric" placeholder="有填就以這格為準"></div>
+      <div class="field"><label for="pcTimes">售價倍率</label><input id="pcTimes" inputmode="decimal" placeholder="例如 3"></div>
+    </div>
+    <details><summary>還要預留通路費、運費或包裝費（選填）</summary><div class="ans"><div class="field"><label for="pcCh">每件通路費</label><input id="pcCh" inputmode="numeric"></div><div class="field"><label for="pcFr">每件運費</label><input id="pcFr" inputmode="numeric"></div><div class="field"><label for="pcBox">每件包裝費</label><input id="pcBox" inputmode="numeric"></div></div></details>
+    <div id="pcOut" aria-live="polite"></div>
+    <button type="button" class="btn ghost block" id="pcDemo">帶入範例看看：1,500 元打 8 折</button>
   </div>
-  <p>開發費有量產就不收。開發費和量產單價分開報，方便你用單件成本估毛利；之後補單，報價也不會被開發費墊高。</p>
-  <p class="muted">少量可以討論。數量低於 300 件時，開發費需另外支付。最後的價格會因為材料選擇和打樣次數而調整。</p>
-  <a class="btn line block" data-line href="#join">加 LINE 聊這一款</a>
-  <a class="textlink" href="#faq">看常見問題</a>　<a class="textlink" href="#ways">回看三種合作方式</a>
-</div></section>
-
-<!-- 怕撞款、專屬五金 -->
-<section class="scene reveal" id="worry"><div class="wrap">
-  <p class="kicker">做出你的樣子</p>
-  <h2>擔心跟市面上的<br>款式太像？</h2>
-  <div class="worry"><b>先看哪裡能改出差異</b>輪廓、結構和五金能改哪些地方，一開始就一起看。從現有款小改時，也會先說明會保留哪些特徵。</div>
-  <div class="worry"><b>想要自己的五金、配件或品牌標？</b>傳參考圖和尺寸給我們，先評估做法，再確認要不要開模。</div>
-  <div class="clip" data-clip="hardware" data-label="看扣件怎麼裝" data-sub="先確認比例、位置和開合手感。" data-shot="從工作桌上挑一枚扣件，到師傅放上皮料試位置（近拍，6～12 秒）">
-    <div class="after"><a class="textlink" href="#faq-hardware" data-openfaq>自己的扣件可以做嗎？</a></div>
-  </div>
-</div></section>
-
-<!-- 台灣或大陸 -->
-<section class="scene reveal" id="where"><div class="wrap">
-  <p class="kicker">在哪裡生產</p>
-  <h2>台灣或大陸，<br>都在台灣驗貨</h2>
-  <p>可以安排台灣或大陸生產，依款式、預算和交期評估。一般來說，台灣生產價格較高，大陸生產價格較低。兩地生產的商品，都在台灣驗貨後才交給你。</p>
-  <div class="clip" data-clip="qc" data-label="看現場怎麼量尺寸" data-sub="台灣驗貨現場｜核對包身尺寸。" data-shot="師傅拿尺核對尺寸，帶到尺、檢查部位和師傅的手（中景，6～12 秒）">
-    <div class="after"><a class="textlink" href="#timeline">看首單生產時間</a></div>
-  </div>
-</div></section>
-
-<!-- 先說好的事 -->
-<section class="scene reveal" id="honest"><div class="wrap">
-  <div class="shot r43 bleed" data-photo="honest"><div class="cap"><b>照片：同一款自有示範品的兩版樣並排</b>只標一個實際修改點，例如「第 2 版｜調整包口挺度」</div></div>
-  <p class="kicker">先說好的事</p>
-  <h2>打樣時，<br>我們一起確認</h2>
-  <div class="worry"><b>材料需要替換時</b>原定材料若找不到，我們會提供備選一起確認。</div>
-  <div class="worry"><b>比例、挺度與手感</b>會在打樣時一起看、一起調整。</div>
-  <div class="worry"><b>價格跟著打樣走</b>修改次數和材料選擇，都會影響最後的價格。</div>
+  <p class="muted">這裡算的是自己的目標成本。確認<b>預計銷售通路、預計零售價和商品款式</b>齊全後，才起算 7 個工作天，由皇霆提供預估價。正式報價依材料及打樣結果確認。</p>
+  <div class="cta"><a class="btn" href="#join">填寫合作需求</a><a class="btn line" data-line href="#join">加 LINE 聊合作需求</a></div>
+  <h3 id="materials" style="margin-top:34px;font-size:22px">材料怎麼選？</h3>
+  <p>先選在意的事，再看哪些材料值得比較。選好的偏好會帶進需求表。</p>
+  <div class="pills" data-name="matPref" data-multi id="matPref" style="margin-bottom:14px"></div>
+  <div id="matList" aria-live="polite"></div>
+  <p class="muted">實際手感、厚度與耐用度隨料號而異，以看料和打樣結果為準。</p>
 </div></section>
 
 <!-- 常見問題 -->
 <section class="scene reveal" id="faq"><div class="wrap">
   <p class="kicker">常見問題</p>
-  <h2>你可能想問</h2>
-  <details open><summary>每款 300 件，可以分色或分尺寸嗎？</summary><div class="ans">每款起訂 300 件。你可以先提供想做的顏色、尺寸和各自的數量，我們會依款式、材料與生產安排確認怎麼配。</div></details>
-  <details><summary>開發費怎麼算？為什麼另外報？</summary><div class="ans">開發費約 2 萬元，依開發內容而定，有量產就不收。開發與量產分開報價，你看單件成本時就能直接拿去算毛利。</div></details>
-  <details><summary>我只有照片，可以開始嗎？</summary><div class="ans">可以先傳照片、實品或設計圖，再說說你喜歡哪裡、想改哪裡。我們看過資料後，會建議從現有款調整，還是另外開發。</div></details>
-  <details><summary>擔心跟市面上的款式太像，怎麼辦？</summary><div class="ans">我們會先看輪廓、結構和五金哪些地方能做出差異。用現有款小改時，也會先讓你知道原款會保留哪些特徵。</div></details>
-  <details id="faq-hardware"><summary>我可以做自己的扣件或五金嗎？</summary><div class="ans">可以先討論。請傳五金的參考圖、預計尺寸和使用位置。我們會先評估做法，再確認是否需要開模，以及相關費用和交期。<br><a class="textlink" data-line href="#join">加 LINE 傳五金參考圖</a></div></details>
-  <details><summary>我想賣這個價位，你們能先估嗎？</summary><div class="ans">可以。等你提供銷售通路、建議售價和商品款式之後，我們可以幫你預估價格。資料齊全後需要 7 個工作天。這是預估價，不是最後價格，最後的價格會依材料和打樣結果調整。</div></details>
-  <details><summary>我想趕某個檔期，來得及嗎？</summary><div class="ans">第一版樣約 20～30 天，後續每版約 10 天，首單生產約 60～70 天。建議上架前半年開始。已有上架日的話，先把日期給我們，一起倒排。</div></details>
-  <details><summary>能選台灣生產嗎？大陸做的在哪裡驗貨？</summary><div class="ans">可以安排在台灣或大陸生產，會依款式、預算和交期一起評估。兩地生產的商品都在台灣驗貨。</div></details>
-  <details><summary>如果找不到我要的材料，或做出來和圖不一樣呢？</summary><div class="ans">原定材料需要替換時，我們會一起看備選。成品的比例、挺度和手感可能和圖面有差異，打樣時會一起確認哪些細節需要調整。</div></details>
-  <details><summary>我的圖和樣品會被放上網站嗎？</summary><div class="ans">不會。這一頁只用工廠、製程與我們自己的素材，客人的商品照片和名字都不會刊登。對開發資料有保密需求，可以在開始前提出。</div></details>
-  <div class="cta"><a class="btn line" data-line href="#join">加 LINE 聊我的款</a></div>
-  <a class="textlink" href="#ways">回看合作方式</a>
+  <h2>先看看這些<br>常問的事</h2>
+  <details open><summary>同一款 300 能不能分色／分尺寸？</summary><div class="ans">可以。自主開發每款 300 雙／件起，同一款的顏色和尺寸可以自行搭配，合計 300 即可。</div></details>
+  <details><summary>首批未滿 300、達到 300 時，樣板開發費如何處理？</summary><div class="ans">開發費先報價，付款後開始開發。首批同款達 300 雙／件，已付的開發費可折抵貨款。未滿 300 也可以討論，報價會分開列出需支付的樣板開發費與商品單價。<br><a class="textlink" href="#pricing">看費用的完整說明</a></div></details>
+  <details><summary>為什麼自主開發需要時間？</summary><div class="ans">圖與實物可能有落差。樣品到手後要試穿、試背、試用，再依回饋修樣，品牌方簽名後才定案。每次修樣製作約 10 天，加空運約 4 天；收到後還有試用、回覆與確認的時間，所以回覆得越快，開發越快。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div></div></details>
+  <details><summary>交期哪一天開始算？</summary><div class="ans">簽名確認樣品及規格，並且收到三成訂金那一天開始算。</div></details>
+  <details><summary>海運、海快、空運怎麼選？</summary><div class="ans">大陸出貨：海運約 15 天、海快約 7 天、空運約 5 天。基本報價以海運計算，改海快或空運，依實際運費補差額。<br><a class="textlink" href="#timeline">切換運輸方式，試算到貨時間</a></div></details>
+  <details><summary>只有照片，可以開始嗎？</summary><div class="ans">請附上照片，標出想保留和想調整的地方，再說明具體的商品類型。有了這些參考依據，才能建議從現有款調整，還是自主開發。</div></details>
+  <details><summary>擔心跟市面上的款式太像，怎麼辦？</summary><div class="ans">輪廓、結構和五金哪些地方能做出差異，會一開始就先看。用現有款小幅調整時，也會先說明原款會保留哪些特徵。</div></details>
+  <details id="faq-hardware"><summary>可以做自己的扣件或五金嗎？</summary><div class="ans">請傳五金的參考圖、預計尺寸和使用位置。先評估做法，再確認是否需要開模，以及相關費用和交期。<div class="clip" data-clip="hardware" data-label="看扣件怎麼裝" data-sub="先確認比例、位置和開合手感。" data-shot="從工作桌上挑一枚扣件，到師傅放上皮料試位置（近拍，6～12 秒）"><div class="after"></div></div><a class="textlink" data-line href="#join">加 LINE 傳五金參考圖</a></div></details>
+  <details><summary>能選台灣生產嗎？大陸做的在哪裡驗貨？</summary><div class="ans">台灣或大陸生產，依款式、預算和交期一起評估。大陸生產的商品出廠前驗一次，到台灣後再驗一次。</div></details>
+  <details><summary>找不到指定的材料，或做出來和圖不一樣呢？</summary><div class="ans">原定材料需要替換時，會提供備選一起確認。比例、挺度和手感可能和圖面有差異，打樣時會確認哪些細節需要調整。修改次數和材料選擇，也會影響正式報價。</div></details>
+  <details><summary>圖和樣品會被放上網站嗎？</summary><div class="ans">不會。這一頁只用工廠、製程與自有素材，客人的商品照片和名字都不會刊登。開發資料有保密需求，可以在開始前提出。</div></details>
 </div></section>
 
-<!-- 一起工作＋開工＋進度頁 -->
+<!-- 聯絡後的流程 -->
 <section class="scene reveal" id="together"><div class="wrap">
-  <p class="kicker">一起工作的樣子</p>
-  <h2>聯絡之後，<br>會發生什麼</h2>
-  <p>先從 LINE 聊品類和上架時間。確認合作後建群組，打樣、修改與量產進度都在這裡對接。</p>
+  <p class="kicker">聯絡之後</p>
+  <h2>三步完成，<br>下一步都看得到</h2>
   <div class="flow">
-    <div class="step"><b>第一步｜說說你是誰、想做什麼</b><br><span class="muted">品類、售價、上架時間和聯絡資料</span></div>
+    <div class="step"><b>第一步｜填基本需求</b><br><span class="muted">品類、售價、上架月份和聯絡資料。送出後會拿到需求編號。</span><br><a class="btn block" href="#join" style="margin-top:8px">填寫合作需求</a></div>
     <div class="arrow">↓</div>
-    <div class="step"><b>第二步｜補齊通路和款式資料</b><br><span class="muted">在哪裡賣、商品或圖片、一定要保留的細節</span></div>
+    <div class="step"><b>第二步｜補通路與款式</b><br><span class="muted">接著在同一張表補，或用 LINE 補傳參考圖。</span><br><a class="btn line block" data-line href="#join" style="margin-top:8px">用 LINE 補傳資料</a></div>
     <div class="arrow">↓</div>
-    <div class="step gold"><b>第三步｜為你預估價格</b><br>銷售通路、建議售價、商品款式都齊了之後，7 個工作天給你預估價。</div>
+    <div class="step gold"><b>第三步｜收到預估價</b><br>確認預計銷售通路、預計零售價和商品款式齊全後，才起算 7 個工作天，回覆預估價。正式報價依材料及打樣結果確認。</div>
   </div>
-  <p class="muted">預估價不是最後價格，最後會依材料和打樣結果調整。</p>
-  <div class="shot r43" data-photo="start"><div class="cap"><b>照片：師傅裁下第一刀</b>圖說：確認開發方向後，開始做第一版樣</div></div>
-  <div class="celebrate">
-    <div>🎉</div>
-    <div class="big">恭喜，正式開始開發</div>
-    <div class="muted">確認開發和開始生產的那一天，我們會在群組送你一張恭喜卡片。</div>
-  </div>
+  <div class="shot r43" data-photo="start"><div class="cap"><b>照片：師傅裁下第一刀</b>確認開發方向後，開始做第一版樣</div></div>
   <div class="card" id="portal">
     <h3>合作後的專屬進度頁<span class="demo-tag">示範畫面</span></h3>
-    <p>開連結就能看目前進度、下一步，以及有哪些事項等你確認。</p>
+    <p>開連結就能看目前進度、下一步，以及有哪些事項等待確認。</p>
     <div class="ph-row"><span>目前</span><b>第一版樣已寄出</b></div>
-    <div class="ph-row"><span>待你確認</span><b>試穿後回覆修改處</b></div>
+    <div class="ph-row"><span>等待確認</span><b>試穿後回覆修改處</b></div>
     <div class="ph-row"><span>下一步</span><b>確認修樣內容</b></div>
     <a class="btn ghost block" href="demo.html" style="margin-top:12px">看示範進度頁</a>
   </div>
-  <div class="cta"><a class="btn block" href="#join">填寫合作需求</a><a class="btn line block" data-line href="#join">加 LINE 聊需求</a></div>
 </div></section>
 
-<!-- 14 填需求 -->
+<!-- 需求表 -->
 <section class="scene reveal" id="join"><div class="wrap">
-  <p class="kicker">開始聊聊</p>
-  <h2>先談你想做哪一款。</h2>
-  <p>你告訴我們售價和上架時間，我們幫你往回算什麼時候該開始。</p>
-  <div class="cta"><a class="btn line" data-line href="#join">加 LINE 聊需求</a></div>
-
+  <p class="kicker">填寫合作需求</p>
+  <h2>帶著具體的款式，<br>開始第一步</h2>
+  <p>填好商品類型、售價和上架月份，就能倒推時程，也知道接下來要準備哪些資料。</p>
   <div class="form" id="formBox">
     <div class="steps"><span class="on" id="bar1"></span><span id="bar2"></span></div>
     <form id="f1" novalidate>
-      <p class="lbl" style="margin-bottom:12px">第一步｜先幫你算時間，再認識你</p>
-      <div class="field" data-f="items"><span class="lbl">想做什麼<span class="req">＊</span></span>
-        <div class="pills" data-name="items" data-multi></div><div class="err"></div></div>
-      <div class="field" data-f="price"><label for="price">預計售價（新台幣）<span class="req">＊</span></label>
-        <input id="price" name="price" inputmode="numeric" placeholder="例如 2980"><label class="check"><input type="checkbox" id="priceUndecided"> 還沒決定</label><div class="hint">有了售價，我們才能幫你往回看材料和做法怎麼選。</div><div class="err"></div></div>
-      <div class="field" data-f="launch"><label for="launch">希望上架的年月<span class="req">＊</span></label>
-        <select id="launch" name="launch"></select><div id="launchNote"></div><div class="err"></div></div>
-      <div class="field" data-f="kind"><span class="lbl">您是公司還是個人<span class="req">＊</span></span><div class="pills" data-name="kind"></div><div class="hint">讓我們知道在跟誰合作，之後開發票也用得到。</div><div class="err"></div></div>
+      <p class="lbl" style="margin-bottom:12px">第一步｜基本需求與聯絡資料</p>
+      <div class="field" data-f="items"><span class="lbl">想做什麼（可複選）<span class="req">＊</span></span><div class="pills" data-name="items" data-multi></div><div class="err"></div></div>
+      <div id="priceFields"></div>
+      <div class="field" data-f="launch"><label for="launch">希望上架月份<span class="req">＊</span></label><select id="launch" name="launch"></select><div class="hint">選上架月份，就能倒推開發、打樣和運輸時間。</div><div id="launchNote" aria-live="polite"></div><div class="err"></div></div>
+      <div class="field" data-f="kind"><span class="lbl">公司還是個人<span class="req">＊</span></span><div class="pills" data-name="kind"></div><div class="err"></div></div>
       <div id="companyBox" hidden>
         <div class="field" data-f="company"><label for="company">公司名稱（發票抬頭）<span class="req">＊</span></label><input id="company" name="company" autocomplete="organization"><div class="err"></div></div>
         <div class="field" data-f="taxId"><label for="taxId">統一編號<span class="req">＊</span></label><input id="taxId" name="taxId" inputmode="numeric" maxlength="8"><div class="err"></div></div>
       </div>
-      <div class="field" data-f="name"><label for="name">怎麼稱呼您<span class="req">＊</span></label><input id="name" name="name" autocomplete="name"><div class="err"></div></div>
-      <div class="field" data-f="phone"><label for="phone">手機<span class="req">＊</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09 開頭 10 碼，海外請加 +國碼"><div class="hint">手機是你在皇霆的專屬編號，用來辨識你的詢問和之後的合作資料。</div><div class="err"></div></div>
+      <div class="field" data-f="name"><label for="name">怎麼稱呼<span class="req">＊</span></label><input id="name" name="name" autocomplete="name"><div class="err"></div></div>
+      <div class="field" data-f="phone"><label for="phone">手機<span class="req">＊</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09 開頭 10 碼，海外請加 +國碼"><div class="hint">手機是專屬編號，用來對應這次詢問和之後的合作資料。</div><div class="err"></div></div>
       <div class="two">
-        <div class="field" data-f="line"><label for="line">LINE ID</label><input id="line" name="line" autocomplete="off"><div class="err"></div></div>
-        <div class="field" data-f="email"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><div class="err"></div></div>
+        <div class="field" data-f="line"><label for="line">LINE ID（選填）</label><input id="line" name="line" autocomplete="off"><div class="err"></div></div>
+        <div class="field" data-f="email"><label for="email">電子信箱（選填）</label><input id="email" name="email" type="email" autocomplete="email"><div class="err"></div></div>
       </div>
-      <div class="hint" style="margin:-8px 0 14px">偏好用 LINE 或 Email 接收回覆，可以在這裡補填（選填）。</div>
       <div class="trap" aria-hidden="true"><label>網站<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <div id="msg1"></div>
-      <button class="btn block" id="go1">送出合作需求</button>
+      <button class="btn block" id="go1">送出，取得需求編號</button>
     </form>
 
     <form id="f2" novalidate hidden>
-      <div class="note ok" style="margin:0 0 10px">已收到你的需求！手上有參考資料，可以現在補，也可以稍後用 LINE 傳。</div><div class="two" style="margin-bottom:16px"><button type="button" class="btn ghost" id="skip2">略過，完成</button><a class="btn line" data-line href="#join">用 LINE 傳資料</a></div>
-      <p class="lbl" style="margin-bottom:12px">第二步｜補齊資料，讓我們往回算得更準</p>
-      <div class="hint" style="margin:-8px 0 14px">想請我們預估價格，需要有：銷售通路、建議售價、商品款式。</div>
+      <div id="got1"></div><div class="two" style="margin-bottom:16px"><button type="button" class="btn ghost" id="skip2">先到這裡，晚點補</button><a class="btn line" data-lineq href="#join">到 LINE 補傳參考圖</a></div>
+      <p class="lbl" style="margin-bottom:4px">第二步｜補通路與款式資料</p>
+      <div class="hint" style="margin:0 0 14px">通路、售價、款式確認齊全，就能起算 7 個工作天的預估價。</div>
       <div class="field" data-f="brand"><label for="brand">品牌名稱<span class="req">＊</span></label><input id="brand" name="brand" placeholder="還沒取名可以寫「還沒決定」"><div class="err"></div></div>
-      <div class="field" data-f="channels"><span class="lbl">在哪裡賣<span class="req">＊</span>（可複選）</span><div class="pills" data-name="channels" data-multi></div><div class="err"></div></div>
-      <div class="field" data-f="way"><span class="lbl">想用哪種方式合作<span class="req">＊</span></span><div class="pills" data-name="way"></div><div class="err"></div></div>
-      <div class="field" data-f="provide"><span class="lbl">您可以提供什麼<span class="req">＊</span></span><div class="pills" data-name="provide"></div><div class="err"></div></div>
-      <div class="field" data-f="qty"><span class="lbl">第一批大約做多少<span class="req">＊</span></span><div class="pills" data-name="qty"></div><div id="qtyNote"></div><div class="err"></div></div>
+      <div class="field" data-f="channels"><span class="lbl">預計在哪裡賣（可複選）<span class="req">＊</span></span><div class="pills" data-name="channels" data-multi></div><div class="err"></div></div>
+      <div class="field" data-f="way"><span class="lbl">合作方式<span class="req">＊</span></span><div class="pills" data-name="way"></div><div class="err"></div></div>
+      <div class="field" data-f="style"><label for="style">具體的商品類型與款式<span class="req">＊</span></label><textarea id="style" name="style" rows="3" maxlength="300" placeholder="例如 方頭低跟女鞋，跟高約 3 公分，想保留鞋口線條"></textarea><div class="hint">寫得越具體，越快能整理出可做的款式與做法。</div><div class="err"></div></div>
+      <div class="field" data-f="provide"><span class="lbl">手上的款式資料（可複選）<span class="req">＊</span></span><div class="pills" data-name="provide" data-multi></div><div class="err"></div></div>
+      <div class="field" data-f="photos"><label for="photos">上傳參考圖（最多 5 張）</label><input id="photos" type="file" accept="image/*" multiple><div class="hint">先在圖上標出想保留和想調整的地方。</div><div class="thumbs" id="thumbs"></div><div class="err"></div></div>
+      <div class="field" data-f="qty"><span class="lbl">第一批大約做多少<span class="req">＊</span></span><div class="pills" data-name="qty"></div><div class="hint" id="qtyHint"></div><div class="err"></div></div>
       <div class="field" data-f="place"><span class="lbl">希望在哪裡生產<span class="req">＊</span></span><div class="pills" data-name="place"></div><div class="err"></div></div>
-      <div class="field" data-f="worries"><span class="lbl">在意的事（可複選）</span><div class="pills" data-name="worries" data-multi></div></div>
-      <div class="field" data-f="photos"><label for="photos">參考照片（最多 5 張）</label><input id="photos" type="file" accept="image/*" multiple><div class="thumbs" id="thumbs"></div><div class="err"></div></div>
-      <div class="field" data-f="note"><label for="note">其他想說的</label><textarea id="note" name="note" rows="3"></textarea></div>
+      <div class="field"><span class="lbl">在意的材料特性（可複選）</span><div class="pills" data-name="material" data-multi></div></div>
+      <div class="field"><span class="lbl">其他在意的事（可複選）</span><div class="pills" data-name="worries" data-multi></div></div>
+      <div class="field" data-f="shoot"><label for="shoot">最晚哪一天需要拍照樣（選填）</label><input id="shoot" type="date"><div class="hint">填了就能回覆全套確認樣來不來得及。</div><div class="err"></div></div>
+      <div class="field" data-f="note"><label for="note">其他想補充的</label><textarea id="note" name="note" rows="3" placeholder="品牌標誌的位置、大小，或包裝想法"></textarea></div>
       <div id="msg2"></div>
-      <button class="btn block" id="go2">送出完整資料</button>
-      
+      <button class="btn block" id="go2">送出通路與款式資料</button>
     </form>
 
     <div class="done" id="done" hidden>
-      <div style="font-size:34px">🎉</div>
-      <div class="big">謝謝你，資料收到了！</div>
+      <div class="big" id="doneTitle"></div>
       <div id="doneNext"></div>
-      <p>我們會依你留的聯絡方式回覆。<br>還有參考圖或細節，可以直接傳到 LINE。</p>
-      <a class="btn line block" data-line href="#join">到 LINE 補傳參考圖</a>
+      <a class="btn line block" data-lineq href="#join">到 LINE 補傳參考圖</a>
+      <p class="hint" id="lineHint"></p>
     </div>
   </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-  <p class="serif" style="font-size:16px;color:var(--ink)">皇霆鞋業</p>
+  <p class="serif" style="font-size:16px;color:var(--ink)">皇霆鞋業有限公司</p>
   <p>女鞋・包包・皮帶・小皮件　品牌開發與代工</p>
   <div class="links"><a data-line href="#join">官方 LINE</a><a id="linkIg" hidden target="_blank" rel="noopener">Instagram</a><a id="linkWeb" hidden target="_blank" rel="noopener">官網</a></div>
 </div></footer>
 
 <div class="dock" id="dock">
-  <a class="btn line" data-line href="#join">加 LINE 聊需求</a>
+  <a class="btn line" data-line href="#join">加 LINE 聊合作需求</a>
   <a class="btn ghost" href="#join" id="dockForm" style="background:#fff">填寫合作需求</a>
 </div>
 
@@ -478,14 +548,18 @@ footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
 /* ===== 設定：之後只要改這裡 ===== */
 var CONFIG = {
   endpoint: 'https://script.google.com/macros/s/AKfycbx8x14VMgdTDygG3GIXbuoO8rpgXcCPX0UiLR8R5mPYaKw_Jfj_EsrmY98SlvDGgDoS/exec',   // 貿易 App 的網址，收需求表用
-  line: '',       // 皇霆鞋業 LINE 加好友連結
+  line: '',       // 皇霆鞋業官方 LINE 加好友連結
+  lineId: '',     // 官方 LINE 帳號（含 @），填了就能在 LINE 帶入需求編號，由客人確認後自己送出
   fbPixel: '',    // FB（Meta）像素編號
   gtag: '',       // Google 廣告編號，例如 AW-123456789
   gadsLead: '',   // Google 廣告「詢價」轉換標籤，例如 AW-123456789/abcDEF
   instagram: '',  // 皇霆 IG 帳號網址
   website: 'https://www.resarah.com',    // 官網網址
-  // 三支短片：src 放影片檔（例如 video/hardware.mp4），poster 放封面圖，ig 放那一支 IG Reel 的網址
+  // 四支短片：src 放影片檔（例如 video/hardware.mp4），poster 放封面圖，ig 放那一支 IG Reel 的網址
+  // 正式照片：填檔案路徑就會換掉灰色位置（例如 photo/cover.jpg）
+  photos: { cover: '', factory: '', store: '', brand: '', start: '' },
   videos: {
+    factory:  { src: '', poster: '', ig: '' },
     hardware: { src: '', poster: '', ig: '' },
     qc:       { src: '', poster: '', ig: '' },
     sample:   { src: '', poster: '', ig: '' }
@@ -494,13 +568,19 @@ var CONFIG = {
 var OPTIONS = {
   items: ['女鞋', '包包', '皮帶', '小皮件'],
   channels: ['官網', '蝦皮或網路平台', '實體店', '百貨專櫃', '團購', '展覽或市集', '還沒開始賣', '其他'],
-  way: ['完全自主開發', '現有款小幅修改', '現有款直接做', '還不確定'],
-  provide: ['只有商品', '商品加設計圖', '照片加設計圖', '只有設計圖', '只有照片'],
-  qty: ['300 以下', '300～499', '500～999', '1,000 以上', '還在估算'],
-  place: ['台灣', '大陸', '聽你們建議'],
+  way: ['完全自主開發', '現有款小幅調整', '現有款直接做'],
+  provide: ['實品', '參考圖', '設計圖', '尺寸或規格'],
+  material: ['觸感', '好整理', '耐用', '輕量', '挺度', '合腳伸展', '顏色一致', '預算'],
+  qty: ['30～99', '100～299', '低於 300', '300～499', '500～999', '1,000 以上', '還在估算'],
+  place: ['台灣', '大陸', '依款式建議'],
   worries: ['怕撞款或被以圖搜圖', '需要自己的五金或配件', '需要品牌標'],
   kind: ['公司', '個人']
 };
+OPTIONS.matPref = OPTIONS.material;
+/* 電腦預覽，或網址後面加 ?preview=1：展示模式，不送任何資料 */
+var FAKE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === 'file:' || /[?&]preview=1/.test(location.search);
+if (FAKE) CONFIG.endpoint = '';
+if (!CONFIG.endpoint) document.getElementById('demoBar').hidden = false;
 
 /* 廣告追蹤：有填編號才載入 */
 (function () {
@@ -549,7 +629,7 @@ var visit = { type: 'visit', vid: (Date.now().toString(36) + Math.random().toStr
     });
   });
   document.addEventListener('click', function (e) {
-    var el = e.target.closest('.btn, .play, .textlink, .tabs a, .have label');
+    var el = e.target.closest('.btn, .play, .textlink, .tabs a, .have label, .seg button, .door');
     if (!el) return;
     var t = el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30);
     if (t && visit.clicks.length < 30) visit.clicks.push(t);
@@ -572,12 +652,15 @@ document.querySelectorAll('[data-line]').forEach(function (a) {
 });
 
 /* 短片：有影片檔就在頁面裡播；沒有就顯示要拍什麼 */
-document.querySelectorAll('[data-clip]').forEach(function (box) {
+function drawClip(box) {
+  box.querySelectorAll('.frame,.sub,.igl').forEach(function (e) { e.remove(); }); box.classList.remove('playing');
   var v = (CONFIG.videos || {})[box.getAttribute('data-clip')] || {};
   var label = box.getAttribute('data-label'), after = box.querySelector('.after');
   var frame = document.createElement('div'); frame.className = 'frame';
-  var igOnly = !v.src && !!v.ig;  // 只有 IG 連結：主按鈕直接連到那一支 Reel
-  if (v.src) {
+  var igOnly = !v.src && !v.yt && !!v.ig;  // 只有 IG 連結：主按鈕直接連到那一支 Reel
+  if (v.yt || (!v.src && !v.ig && v.poster)) {
+    if (v.poster) { var pi = document.createElement('img'); pi.src = v.poster; pi.alt = ''; pi.style.cssText = 'width:100%;height:100%;object-fit:cover'; frame.appendChild(pi); }
+  } else if (v.src) {
     frame.innerHTML = '<video muted playsinline preload="none"' + (v.poster ? ' poster="' + v.poster + '"' : '') + ' src="' + v.src + '"></video>';
   } else if (igOnly && v.poster) {
     frame.innerHTML = '<img src="' + v.poster + '" alt="" style="width:100%;height:100%;object-fit:cover">';
@@ -591,6 +674,7 @@ document.querySelectorAll('[data-clip]').forEach(function (box) {
   } else {
     play = document.createElement('button'); play.type = 'button'; play.textContent = label;
     play.onclick = function () {
+      if (v.yt) { box.classList.add('playing'); frame.innerHTML = '<iframe title="' + label + '" style="width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.youtube-nocookie.com/embed/' + v.yt + '?autoplay=1&mute=1&playsinline=1&rel=0"></iframe>'; return; }
       var video = frame.querySelector('video');
       if (!video) return;
       box.classList.add('playing'); video.controls = true; video.play();
@@ -598,26 +682,45 @@ document.querySelectorAll('[data-clip]').forEach(function (box) {
   }
   play.className = 'play'; play.style.textDecoration = 'none';
   frame.appendChild(play);
-  var sub = document.createElement('div'); sub.className = 'sub'; sub.textContent = (v.src ? '字幕：' : '重點：') + box.getAttribute('data-sub');
+  var sub = document.createElement('div'); sub.className = 'sub'; sub.textContent = (v.src || v.yt ? '字幕：' : '重點：') + box.getAttribute('data-sub');
   box.insertBefore(sub, after); box.insertBefore(frame, sub);
   if (v.ig && !igOnly) {
-    var ig = document.createElement('a'); ig.className = 'textlink'; ig.href = v.ig; ig.target = '_blank'; ig.rel = 'noopener';
+    var ig = document.createElement('a'); ig.className = 'textlink igl'; ig.href = v.ig; ig.target = '_blank'; ig.rel = 'noopener';
     ig.textContent = '到 IG 看完整' + label.replace(/^看/, '');
     after.appendChild(ig);
   }
-});
+}
+document.querySelectorAll('[data-clip]').forEach(drawClip);
 /* 點「看專屬五金常見問題」時，順便把那一題打開 */
 document.querySelectorAll('[data-openfaq]').forEach(function (a) {
   a.addEventListener('click', function () { var d = document.querySelector(a.getAttribute('href')); if (d) d.open = true; });
 });
-/* 你手上有什麼：選了就出現準備提示 */
-document.querySelectorAll('[name="have"]').forEach(function (r) {
-  r.addEventListener('change', function () {
-    document.querySelectorAll('#have .tip').forEach(function (t) {
-      var k = t.getAttribute('data-tip'); t.classList.toggle('on', k === r.value || k === 'any');
-    });
+/* 正式照片 */
+function drawPhoto(b) {
+  var src = (CONFIG.photos || {})[b.getAttribute('data-photo')]; if (!src) return;
+  var img = document.createElement('img'); img.alt = ''; img.onload = function () { b.innerHTML = ''; b.appendChild(img); }; img.src = src;  // 讀得到才換，讀不到維持原樣
+}
+document.querySelectorAll('[data-photo]').forEach(drawPhoto);
+/* 企劃在貿易系統「招商頁素材」放、老闆同意後的照片和短片，會自動換上；只收圖片和 YouTube 編號 */
+function useMaterials(m, ok) {
+  Object.keys((m && m.photos) || {}).forEach(function (k) { if (k in CONFIG.photos && ok.test(m.photos[k])) CONFIG.photos[k] = m.photos[k]; });
+  Object.keys((m && m.videos) || {}).forEach(function (k) { var v = m.videos[k] || {}; if (!(k in CONFIG.videos) || !ok.test(v.poster)) return;
+    CONFIG.videos[k] = { src: '', ig: '', poster: v.poster, yt: /^[A-Za-z0-9_-]{11}$/.test(v.yt) ? v.yt : '' }; });
+  document.querySelectorAll('[data-photo]').forEach(drawPhoto); document.querySelectorAll('[data-clip]').forEach(drawClip);
+}
+var MAT_URL = /^https:\/\/lh3\.googleusercontent\.com\/d\/[A-Za-z0-9_-]+=w\d+$/, MAT_DATA = /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/;
+if (CONFIG.endpoint) {
+  try { var savedMat = localStorage.getItem('mat'); if (savedMat) useMaterials(JSON.parse(savedMat), MAT_URL); } catch (e) {}
+  fetch(CONFIG.endpoint + '?m=1').then(function (r) { return r.json(); }).then(function (m) { useMaterials(m, MAT_URL); try { localStorage.setItem('mat', JSON.stringify(m)); } catch (e) {} }).catch(function () {});
+} else {
+  window.addEventListener('message', function (e) {  // 展示模式才收：貿易系統的預覽把圖傳進來
+    if (!e.data || e.data.type !== 'matPreview') return;
+    useMaterials(e.data, MAT_DATA);
+    var at = String(e.data.at || ''), el = at && [].slice.call(document.querySelectorAll('[data-photo],[data-clip]')).filter(function (x) { return x.getAttribute('data-photo') === at || 'v_' + x.getAttribute('data-clip') === at; })[0];
+    if (el) { for (var p = el; p; p = p.parentElement) { if (p.tagName === 'DETAILS') p.open = true; if (p.id === 'factoryClip') p.hidden = false; }
+      document.querySelectorAll('.reveal').forEach(function (x) { x.classList.add('in'); }); el.scrollIntoView({ block: 'center' }); }
   });
-});
+}
 
 /* 往下滑時一格一格浮現；上方分頁跟著亮 */
 var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (list) {
@@ -628,7 +731,7 @@ var tabLinks = Array.prototype.slice.call(document.querySelectorAll('.tabs a'));
 var dock = document.getElementById('dock');
 function onScroll() {
   var y = window.scrollY + 90, current = '';
-  tabLinks.forEach(function (a) { var t = document.querySelector(a.getAttribute('href')); if (t && t.offsetTop <= y) current = a.getAttribute('href'); });
+  tabLinks.forEach(function (a) { var t = document.querySelector(a.getAttribute('href')); if (t && t.getBoundingClientRect().top + window.scrollY <= y) current = a.getAttribute('href'); });
   tabLinks.forEach(function (a) {
     var on = a.getAttribute('href') === current;
     if (on && !a.classList.contains('on')) { var bar = a.parentNode; bar.scrollLeft = a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2; }
@@ -656,40 +759,6 @@ document.querySelectorAll('.pills[data-name]').forEach(function (box) {
   }
   sel.innerHTML = html; document.getElementById('calcMonth').innerHTML = html;
 })();
-/* 反推：只用頁面上寫的天數。第一版樣最長 30 天＋兩次修改 20 天＋首單生產最長 70 天；建議再多留時間，抓半年前開始 */
-var PLAN = { sample: 30, fixes: 20, make: 70 };
-function dayText(d) { return d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月' + (d.getDate() <= 10 ? '上旬' : d.getDate() <= 20 ? '中旬' : '下旬'); }
-function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
-function planHtml(v) {
-  var m = /^(\d{4})-(\d{2})$/.exec(v || ''), now = new Date();
-  if (!v) return '';
-  var foot = '<div class="hint">用一般天數估算，抓兩次修改，不是交期承諾。訂做材料、開模，或遇到長假，要另外加時間。</div>';
-  var li = function (a, d) { return '<li><span>' + a + '</span><b>' + d + '</b></li>'; };
-  if (!m) {
-    return '<div class="back">還沒決定也沒關係。<b>如果今天就開始：</b><ul>' + li('第一版樣', dayText(addDays(now, PLAN.sample))) +
-      li('確認樣', dayText(addDays(now, PLAN.sample + PLAN.fixes))) + li('首單生產完成，大約', dayText(addDays(now, PLAN.sample + PLAN.fixes + PLAN.make))) + '</ul>' + foot + '</div>';
-  }
-  var on = new Date(+m[1], +m[2] - 1, 1), start = new Date(+m[1], +m[2] - 7, 1);
-  var make = addDays(on, -PLAN.make), latest = addDays(make, -PLAN.sample - PLAN.fixes);
-  if (latest < now) return '<div class="back"><b>用一般時程，時間不太夠。</b>可以延後上架，或從現有款小改、直接做，我們一起看。<ul>' +
-    li('從今天開始，大約完成', dayText(addDays(now, PLAN.sample + PLAN.fixes + PLAN.make))) + '</ul>' + foot + '</div>';
-  var say = start <= now ? '<b>現在就該開始了。</b>越早確認款式，越有時間修改。你準備好了嗎？'
-    : '<b>時間還夠。</b>可以先準備參考圖和想保留的細節。你準備好了嗎？';
-  return '<div class="back">' + say + '<ul>' + li('建議開始開發', start <= now ? '現在' : dayText(start)) + li('最晚開始打樣', dayText(latest)) + li('最晚開始生產', dayText(make)) +
-    li('上架', +m[1] + ' 年 ' + +m[2] + ' 月') + '</ul>' + foot + '</div>';
-}
-document.getElementById('calcMonth').onchange = function () {
-  document.getElementById('calcOut').innerHTML = planHtml(this.value);
-  var l = document.getElementById('launch'); l.value = this.value; l.onchange();  // 上面選過，需求表就自動帶入
-};
-document.getElementById('launch').onchange = function () {
-  document.getElementById('launchNote').innerHTML = planHtml(this.value);
-};
-document.getElementById('priceUndecided').onchange = function () { var i = document.getElementById('price'); i.disabled = this.checked; if (this.checked) i.value = ''; };
-document.querySelector('[data-name="qty"]').addEventListener('change', function () {
-  var v = (document.querySelector('[name="qty"]:checked') || {}).value;
-  document.getElementById('qtyNote').innerHTML = v === '300 以下' ? '<div class="note warn">少量可以討論。數量低於 300 件時，開發費需另外支付。</div>' : '';
-});
 document.querySelector('[data-name="kind"]').addEventListener('change', function () {
   document.getElementById('companyBox').hidden = (document.querySelector('[name="kind"]:checked') || {}).value !== '公司';
 });
@@ -723,28 +792,208 @@ function utm() {
   return keep;
 }
 function send(body) {
-  if (!CONFIG.endpoint) {  // 預覽用：還沒接上貿易 App 時假裝成功
-    return new Promise(function (r) { setTimeout(function () { r(body.step === 2 ? { ok: true } : { ok: true, leadId: 'Q00000000', key: 'demo' }); }, 500); });
-  }
+  if (!CONFIG.endpoint) return new Promise(function (r) { setTimeout(function () { r({ ok: true, demo: true, leadId: '', key: '' }); }, 300); });  // 展示模式
   return fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
     .then(function (r) { return r.json(); })
-    .catch(function () { return { ok: false, error: '網路不穩，請再送一次，或直接加 LINE 聯絡我們。' }; });
+    .catch(function () { return { ok: false, error: '網路不穩，資料還沒送出，請再送一次。' }; });
 }
 var lead = null;
 var f1 = document.getElementById('f1'), f2 = document.getElementById('f2');
+/* ===== 合作方式：選一次，流程、試算、需求表一起換 ===== */
+/* 第一批數量：依合作方式只給合理的選項 */
+var QTY_HIDE = { dev: ['30～99', '100～299', '低於 300'], tweak: ['30～99', '100～299'], ready: ['低於 300'] };
+var QTY_HINT = { dev: '完全自主開發每款 300 雙／件起，顏色和尺寸可以合計。<a href="#pricing">未滿 300 看這裡</a>', tweak: '小幅調整的起訂量可以低於 300，實際數量依款式而定。', ready: '女鞋每色 15 雙、每款合計 30 雙起，其他品項依款式確認。' };
+function drawQty(w) {
+  document.querySelectorAll('[name="qty"]').forEach(function (i) {
+    var off = QTY_HIDE[w].indexOf(i.value) >= 0; i.closest('label').style.display = off ? 'none' : '';
+    if (off && i.checked) { i.checked = false; }
+  });
+  $('qtyHint').innerHTML = QTY_HINT[w];
+}
+var WAY = { dev: '完全自主開發', tweak: '現有款小幅調整', ready: '現有款直接做' };
+var TITLES = { dev: '自主開發，<br>從紙版到到貨', tweak: '小幅調整，<br>做出品牌差異', ready: '現有款直接做，<br>先選要找的類型' };
+var state = { way: 'dev', ship: '海運' };
+function $(id) { return document.getElementById(id); }
+function setWay(w, carry) {
+  state.way = w;
+  document.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== w; });
+  document.querySelectorAll('.seg [data-way]').forEach(function (b) { var on = b.getAttribute('data-way') === w; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  document.querySelectorAll('[data-card]').forEach(function (c) { c.classList.toggle('on', !!carry && c.getAttribute('data-card') === w); });
+  $('routeTitle').innerHTML = TITLES[w]; drawQty(w);
+  if (carry) { var r = document.querySelector('[name="way"][value="' + WAY[w] + '"]'); if (r) r.checked = true; }
+  calc();
+}
+document.querySelectorAll('[data-way]').forEach(function (b) { b.addEventListener('click', function () { setWay(b.getAttribute('data-way'), true); }); });
+$('doorFactory').onclick = function () { var c = $('factoryClip'); c.hidden = !c.hidden; this.setAttribute('aria-expanded', !c.hidden); };
+
+/* 手上的款式資料：複選，帶進需求表 */
+var HAVE = { '實品': '拍正面、側面、底部和細節。', '參考圖': '圈出想保留的地方，再標出哪裡要改。', '設計圖': '附上尺寸、材料和指定的五金。', '尺寸或規格': '鞋寫尺碼與跟高，包寫長寬高與背帶長。' };
+function syncChecks(from, to, vals) { document.querySelectorAll('[name="' + to + '"]').forEach(function (i) { i.checked = vals.indexOf(i.value) >= 0; }); }
+document.querySelectorAll('[name="have"]').forEach(function (c) { c.addEventListener('change', function () {
+  var v = values(document, 'have'); syncChecks('have', 'provide', v);
+  $('haveTips').innerHTML = v.map(function (k) { return '<div class="note ok"><b>' + k + '：</b>' + HAVE[k] + '</div>'; }).join('') + (v.length ? '<a class="textlink" href="#join">選好的資料已帶進需求表，去填寫</a>' : '');
+}); });
+
+/* 試用重點與修樣版次 */
+var TRY = { '女鞋': ['合腳', '走路穩定', '舒適度'], '包包': ['背帶長寬', '裝東西後的包型', '內袋與使用方式'], '皮帶': ['長度', '寬度與厚度', '扣具', '工藝'], '小皮件': ['材料', '尺寸', '規格', '手感'] };
+function showTry(k) {
+  document.querySelectorAll('[data-try]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-try') === k); });
+  $('tryOut').innerHTML = '<div class="note ok"><b>' + (k === '女鞋' ? '鞋' : k) + '的試用重點</b><br>' + TRY[k].map(function (x) { return '・' + x; }).join('<br>') + '</div>';
+}
+document.querySelectorAll('[data-try]').forEach(function (b) { b.onclick = function () { showTry(b.getAttribute('data-try')); openTry(true); }; });
+function openTry(on) { $('tryOut').hidden = !on; $('tryBtn').setAttribute('aria-expanded', on); $('tryBtn').textContent = on ? '收起試用重點' : '看試用重點'; }
+$('tryBtn').onclick = function () { openTry($('tryOut').hidden); };
+showTry('女鞋');
+var VERS = [['第一版看整體', '實際試穿、試背、試用，記下要保留和要改的地方。', '回覆要改的地方，雙方確認後進入第二版，約 14 天收到。'], ['第二版看修改結果', '對照上一版的回饋，確認每一處有沒有改到位。', '都到位就做確認樣；還有要改的，進入第三版。'], ['第三版只修還沒到位的地方', '有需要才做，集中處理剩下的細節。', '完成後做確認樣。'], ['確認樣看最後規格', '製作約 10 天，加空運約 4 天收到。核對材料、尺寸、品牌標誌與包裝，由品牌方確認。', '簽名確認樣品及規格，並付三成訂金。']];
+document.querySelectorAll('[data-ver]').forEach(function (b) { b.onclick = function () {
+  document.querySelectorAll('[data-ver]').forEach(function (x) { x.classList.toggle('on', x === b); });
+  var v = VERS[b.getAttribute('data-ver')]; $('verOut').innerHTML = '<div class="note ok"><b>' + v[0] + '</b><br>' + v[1] + '</div><p class="next">下一步：' + v[2] + '</p>';
+}; });
+document.querySelector('[data-ver="0"]').click();
+
+/* 品牌標誌：三條路線共用同一段 */
+document.querySelectorAll('[data-logo]').forEach(function (box) {
+  box.innerHTML = '<div class="logo-box"><b class="t">讓品牌出現在想被記住的地方</b>鞋墊上的品牌名、包袋裡的標誌，或拆開盒子時看見的包裝，都能一起規劃。先確認 Logo 放在哪裡、要多大，再看適合用壓印、燙金，還是車上品牌標。' +
+    '<button type="button" class="btn ghost block" style="margin-top:10px" aria-expanded="false">看 Logo 可以放哪裡</button><div hidden><div class="logo-grid"><div><b>鞋墊</b>壓印、燙金</div><div><b>包袋內裡</b>車上品牌標、壓印</div><div><b>皮帶與小皮件</b>壓印、燙金</div><div><b>盒子、收納袋</b>可協助規劃</div></div>' +
+    '<p style="margin:10px 0 0">請準備 Logo 圖檔，寫上大小與位置。盒子、收納袋等各項起訂量分開確認，實際工法依材料評估。</p></div></div>';
+  var b = box.querySelector('button'), d = b.nextElementSibling;
+  b.onclick = function () { d.hidden = !d.hidden; b.setAttribute('aria-expanded', !d.hidden); b.textContent = d.hidden ? '看 Logo 可以放哪裡' : '收起 Logo 位置'; };
+});
+$('readyType').oninput = function () { $('style').value = this.value; };
+
+/* ===== 時程試算 =====
+   生產天數一律不含運輸：自主開發 45～55、現有款 25，另加選的運輸；材料時間另計 */
+var PLAN = { sample: [20, 30], fix: 10, confirm: 10, readyConfirm: 7, air: 4, devMake: [45, 55], readyMake: 25, tweakSample: 14, ship: { '海運': 15, '海快': 7, '空運': 5 } };
+var SHIP_TEXT = { '海運': '基本報價', '海快': '依實際運費補差額', '空運': '依實際運費補差額' };
+function dayText(d) { return d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日'; }
+function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+function li(a, d) { return '<li><span>' + a + '</span><b>' + d + '</b></li>'; }
+function planSpec() {
+  var t = PLAN.ship[state.ship], s = { tail: +$('calcShop').value, rounds: +$('calcFix').value, tryD: +$('calcTry').value };
+  if (state.way === 'ready') { s.arrive = PLAN.readyMake + t; s.make = PLAN.readyMake; s.pre = PLAN.readyConfirm + PLAN.air + s.tryD; }
+  if (state.way === 'dev') { s.makeMin = PLAN.devMake[0]; s.make = PLAN.devMake[1]; s.arriveMin = s.makeMin + t; s.arrive = s.make + t; s.preDays = s.tryD * (s.rounds + 2) + (PLAN.fix + PLAN.air) * s.rounds + PLAN.confirm + PLAN.air; s.pre = PLAN.sample[1] + PLAN.air + s.preDays; }
+  s.trans = t; return s;
+}
+function tooLate() {
+  var o = '<div class="note warn"><b>用現在的條件，預估會趕不上這個月份。</b><br>下一步可以：';
+  if (state.way === 'dev') o += '<div class="swatch"><button type="button" class="btn ghost" data-go="tweak">先確認有沒有可調整的現有款</button><button type="button" class="btn ghost" data-go="ready">先確認有沒有可直接做的現有款</button></div>';
+  if (state.way === 'tweak') o += '<div class="swatch"><button type="button" class="btn ghost" data-go="ready">先確認有沒有可直接做的現有款</button></div>';
+  if (state.way !== 'tweak' && state.ship !== '空運') o += '<div class="swatch"><button type="button" class="btn ghost" data-goship="空運">改看空運的時間</button></div>';
+  return o + '也可以把上架月份往後選，再看一次。</div>';
+}
+function planHtml(v) {
+  if (!v) return '<div class="hint">選上架月份，這裡會列出預估的開始、簽樣與到貨時間。</div>';
+  var s = planSpec(), now = new Date(), m = /^(\d{4})-(\d{2})$/.exec(v), on = m ? new Date(+m[1], +m[2] - 1, 1) : null, o = '', late = false;
+  now = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var tail = on ? addDays(on, -s.tail) : null;
+  if (state.way === 'tweak') {
+    late = on && addDays(now, PLAN.tweakSample) > tail;
+    o = '<b>預估｜' + WAY.tweak + '</b><ul>' + li('如果今天確認修改內容', dayText(now)) + li('第一版樣到手', '約 ' + dayText(addDays(now, PLAN.tweakSample))) +
+      li('試用與回覆', '依回覆時間') + li('每次修樣收到（製作 10＋空運 4）', '約 14 天') + li('確認樣收到（製作 10＋空運 4）', '約 14 天') + li('簽樣、付三成訂金', '定案後') + li('材料需要訂購或訂製時', '另加材料時間') + li('生產', '依品項確認') + li(state.ship, '約 ' + PLAN.ship[state.ship] + ' 天（' + SHIP_TEXT[state.ship] + '）') + li('首批到貨', '依品項確認') + (on ? li('最晚要到貨', dayText(tail)) : '') + '</ul>' +
+      '<div class="hint">首批到貨時間依品項與修改內容確認，確認後才能倒推最晚開始日。</div>';
+  } else {
+    var dev = state.way === 'dev', base = on ? addDays(tail, -s.arrive - s.pre) : now, sign = addDays(base, s.pre), arr = addDays(sign, s.arrive);
+    late = on && base < now;
+    var rows = '';
+    if (dev) rows = li('確認需求，開始開發', dayText(base)) + li('第一版樣到手（製作 20～30＋空運 4 天）', dayText(addDays(base, PLAN.sample[1] + PLAN.air))) +
+      (s.rounds ? li('修樣 ' + s.rounds + ' 次（每次製作 10＋空運 4 天）', '共 ' + (PLAN.fix + PLAN.air) * s.rounds + ' 天') : '');
+    else rows = li('選好款式，開始做確認樣', dayText(base));
+    var cf = dev ? PLAN.confirm : PLAN.readyConfirm, times = dev ? s.rounds + 2 : 1;
+    rows += li('確認樣（製作 ' + cf + '＋空運 ' + PLAN.air + ' 天）', '約 ' + (cf + PLAN.air) + ' 天') + li('收到樣品後，試用與回覆（' + times + ' 次，每次 ' + s.tryD + ' 天）', '共 ' + s.tryD * times + ' 天') + li(dev ? '簽樣、付三成訂金' : '簽樣、付三成訂金', dayText(sign)) +
+      li('材料需要訂購或訂製時', '另加材料時間') + li('生產', '約 ' + (dev ? s.makeMin + '～' : '') + s.make + ' 天') + li(state.ship, '約 ' + s.trans + ' 天（' + SHIP_TEXT[state.ship] + '）') +
+      li('預計到貨', (dev && !on ? dayText(addDays(sign, s.arriveMin)) + '～' : '') + dayText(arr)) + li('拍照與上架準備', s.tail + ' 天') +
+      li('可以上架', on ? +m[1] + ' 年 ' + +m[2] + ' 月' : dayText(addDays(arr, s.tail)));
+    var head = late ? '<b>預估｜回推的開始日已經過了</b>' : on ? '<b>預估｜最晚的開始時間</b>' : '<b>預估｜如果現在開始，約 ' + dayText(arr) + ' 到貨</b>';
+    o = head + '<ul>' + rows + '</ul><div class="hint">' + (dev ? '到貨估算用較長的生產 55 天，另加' + state.ship + '約 ' + s.trans + ' 天，從簽樣並收到三成訂金起算。' : '交期從簽樣並收到三成訂金起算，選款的時間另計。') + '</div>';
+    if (late) o += '<div class="hint">從今天開始，預計約 <b>' + dayText(addDays(now, s.pre + s.arrive)) + '</b> 到貨。</div>';
+  }
+  if (!on) o += '<div class="note ok">眼前可以先做：' + { dev: '在參考圖上標出想保留和想調整的地方，寫下尺寸與規格。', tweak: '選出想調整的現有款，標出要改的細節。', ready: '寫下要找的商品類型、顏色與數量。' }[state.way] + '</div>';
+  var item = $('calcItem').value;
+  if (state.way === 'ready' && item !== '女鞋') o += '<div class="hint">' + item + '的起訂量與生產天數依款式確認，這裡先用 25 天估算。</div>';
+  if (state.way !== 'ready') o += '<div class="hint">' + item + '的試用重點：' + TRY[item].join('、') + '。</div>';
+  return '<div class="back">' + o + (late ? tooLate() : '') + '<div class="hint">以上都是預估日期。台灣生產沒有這段跨海運輸，時程另外確認。試算沒有算進等材料的時間；需要訂購或訂製材料時，樣品和首批生產都要另外加上材料時間，每種材料不同，確認材料後告知。開模或遇到長假，也會再加時間。</div></div>';
+}
+function calc() {
+  if (!$('calcMonth').options.length) return;
+  $('devOpts').hidden = state.way === 'tweak'; $('fixBox').hidden = state.way !== 'dev'; $('shipOpts').hidden = state.way === 'tweak';
+  document.querySelectorAll('[data-ship]').forEach(function (b) { var on = b.getAttribute('data-ship') === state.ship; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  var v = $('calcMonth').value;
+  $('calcOut').innerHTML = planHtml(v) + (v ? '<div class="cta"><a class="btn" href="#join">帶著試算結果填寫合作需求</a><a class="btn line" data-line href="' + esc(CONFIG.line || '#join') + '">加 LINE 聊合作需求</a></div>' : '');
+  $('launchNote').innerHTML = $('launch').value ? planHtml($('launch').value) : '';
+}
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('[data-go]'), b = e.target.closest('[data-goship],[data-ship]');
+  if (a) setWay(a.getAttribute('data-go'), true);
+  if (b) { state.ship = b.getAttribute('data-goship') || b.getAttribute('data-ship'); calc(); }
+});
+['calcFix', 'calcTry', 'calcShop'].forEach(function (id) { $(id).onchange = calc; });
+$('calcItem').innerHTML = OPTIONS.items.map(function (o) { return '<option>' + o + '</option>'; }).join('');
+$('calcItem').onchange = function () { var k = this.value, c = document.querySelector('[name="items"][value="' + k + '"]'); showTry(k); if (c && !c.checked) { c.checked = true; drawPrices(); } calc(); };
+$('calcMonth').onchange = function () { $('launch').value = this.value; calc(); };
+$('launch').onchange = function () { $('calcMonth').value = this.value; calc(); };
+
+/* ===== 售價試算 ===== */
+function num(id) { var n = parseFloat($(id).value.replace(/[,，元\s]/g, '')); return n > 0 ? n : 0; }
+function money(n) { return (n < 0 ? '-' : '') + 'NT$' + Math.abs(Math.round(n)).toLocaleString('en-US'); }
+function priceCalc() {
+  var sell = num('pcSell') || Math.round(num('pcPrice') * +$('pcOff').value), times = num('pcTimes'), out = $('pcOut');
+  if (!sell || !times) { out.innerHTML = '<div class="hint">填售價和倍率，就能看到每件目標成本。</div>'; return; }
+  var cost = sell / times, keep = num('pcCh') + num('pcFr') + num('pcBox');
+  out.innerHTML = '<div class="back">實際賣價 ' + money(sell) + ' ÷ 倍率 ' + times + '<br>每件目標成本 <span class="bigcost">' + money(cost) + '</span>' +
+    (keep ? '<br>預留費用 ' + money(keep) + '，' + (cost >= keep ? '剩下的商品成本空間 <b>' + money(cost - keep) + '</b>' : '<b>超過目標成本 ' + money(keep - cost) + '</b>，可以調整售價或預留費用再看') : '') + '</div>' +
+    (num('pcPrice') ? '<button type="button" class="btn ghost block" id="pcUse" style="margin:10px 0">把零售價帶進需求表的' + esc($('calcItem').value) + '</button>' : '');
+  var u = $('pcUse'); if (u) u.onclick = function () {
+    var k = $('calcItem').value, c = document.querySelector('[name="items"][value="' + k + '"]'); c.checked = true; drawPrices();
+    var i = document.querySelector('[data-price="' + k + '"]'), x = document.querySelector('[data-und="' + k + '"]'); x.checked = false; i.disabled = false; i.value = Math.round(num('pcPrice')); u.textContent = '已帶進需求表';
+  };
+}
+['pcPrice', 'pcSell', 'pcTimes', 'pcCh', 'pcFr', 'pcBox'].forEach(function (id) { $(id).oninput = priceCalc; }); $('pcOff').onchange = priceCalc;
+$('pcDemo').onclick = function () { $('pcPrice').value = '1500'; $('pcOff').value = '0.8'; $('pcSell').value = ''; $('pcTimes').value = '3'; priceCalc(); };
+
+/* ===== 材料比較 ===== */
+var MATS = [
+  ['真皮', ['觸感', '耐用'], '有自然紋理，用久會有使用痕跡。每張皮的紋路、厚薄略有不同，怕水與保養方式依處理而異。'],
+  ['超纖合成革', ['好整理', '耐用', '顏色一致'], '顏色與厚度較一致，許多料號耐磨、好裁切。手感與透氣隨料號差異大。'],
+  ['一般 PU', ['預算', '顏色一致', '好整理'], '顏色與表面選擇多，單價通常較好控制。耐用度隨底布與表層而異，要看使用環境。'],
+  ['帆布', ['輕量', '挺度', '預算'], '有厚薄之分，厚的較挺。會吸水，深色要留意摩擦掉色，可加塗層或裡布。'],
+  ['聚酯／尼龍裡布', ['輕量', '好整理', '預算'], '輕、快乾，常用在內裡。尼龍與聚酯的手感、強度隨紗線和織法不同。'],
+  ['彈性布', ['合腳伸展'], '能延展，適合需要貼合的鞋面或收口。彈性方向與回彈力要打樣確認。'],
+  ['夾積或貼合布', ['挺度', '觸感'], '多層材料貼合，可以增加挺度、厚度或柔軟度。貼合材與耐折度要一起確認。']
+];
+function drawMats() {
+  var p = values(document, 'matPref');
+  if (!p.length) { $('matList').innerHTML = '<div class="hint">點選上面在意的事，材料差異就會展開。</div>'; return; }
+  $('matList').innerHTML = MATS.map(function (m) { return [m, m[1].filter(function (t) { return p.indexOf(t) >= 0; })]; }).sort(function (a, b) { return b[1].length - a[1].length; }).map(function (x) {
+    return '<div class="mat' + (x[1].length ? ' hit' : '') + '"><b>' + x[0][0] + '</b>' + x[1].map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '<br>' + x[0][2] + '</div>'; }).join('') + '<a class="textlink" href="#join">偏好已帶進需求表，去填寫</a>';
+}
+
+/* ===== 各品類售價 ===== */
+function drawPrices() {
+  var box = $('priceFields'), keep = {};
+  box.querySelectorAll('[data-price]').forEach(function (i) { var k = i.getAttribute('data-price'); keep[k] = [i.value, box.querySelector('[data-und="' + k + '"]').checked]; });
+  box.innerHTML = values(f1, 'items').map(function (k) { var o = keep[k] || ['', false];
+    return '<div class="field" data-f="price_' + k + '"><label for="price_' + k + '">' + k + '預計零售價（新台幣）<span class="req">＊</span></label><input id="price_' + k + '" data-price="' + k + '" inputmode="numeric" placeholder="例如 1500" value="' + esc(o[0]) + '"' + (o[1] ? ' disabled' : '') + '><label class="check"><input type="checkbox" data-und="' + k + '"' + (o[1] ? ' checked' : '') + '> 還沒決定</label><div class="err"></div></div>'; }).join('');
+}
+
+f1.querySelector('[data-name="items"]').addEventListener('change', function () { drawPrices(); var v = values(f1, 'items'); if (v.length && v.indexOf($('calcItem').value) < 0) { $('calcItem').value = v[0]; showTry(v[0]); calc(); } });
+$('priceFields').addEventListener('change', function (e) { var k = e.target.getAttribute('data-und'); if (!k) return; var i = document.querySelector('[data-price="' + k + '"]'); i.disabled = e.target.checked; if (i.disabled) i.value = ''; });
+$('matPref').addEventListener('change', function () { syncChecks('matPref', 'material', values(document, 'matPref')); drawMats(); });
+f2.querySelector('[data-name="way"]').addEventListener('change', function () { var w = values(f2, 'way')[0]; Object.keys(WAY).forEach(function (k) { if (WAY[k] === w) setWay(k, true); }); });
+drawMats(); priceCalc(); setWay('dev', false);
+
 f1.onsubmit = function (e) {
   e.preventDefault();
   var g = function (id) { return document.getElementById(id).value.trim(); };
-  var undecided = document.getElementById('priceUndecided').checked;
-  var body = Object.assign({ step: 1, items: values(f1, 'items'), price: undecided ? '還沒決定' : g('price'), launch: g('launch'), kind: values(f1, 'kind')[0] || '', company: g('company'), taxId: g('taxId'), name: g('name'), phone: g('phone'),
+  var prices = {}; values(f1, 'items').forEach(function (k) { prices[k] = document.querySelector('[data-und="' + k + '"]').checked ? '還沒決定' : $('price_' + k).value.trim(); });
+  var body = Object.assign({ step: 1, items: values(f1, 'items'), prices: prices, launch: g('launch'), kind: values(f1, 'kind')[0] || '', company: g('company'), taxId: g('taxId'), name: g('name'), phone: g('phone'),
     line: g('line'), email: g('email'), website: f1.querySelector('[name="website"]').value, page: location.href.slice(0, 300) }, utm());
   var err = {};
   if (!body.items.length) err.items = '請至少選一種。';
-  if (!undecided && !/^\d{2,6}$/.test(body.price.replace(/[,，元\s]/g, ''))) err.price = '請填數字，例如 2980；還沒決定就勾「還沒決定」。';
+  Object.keys(prices).forEach(function (k) { if (prices[k] !== '還沒決定' && !/^[1-9]\d{1,5}$/.test(prices[k].replace(/[,，元\s]/g, ''))) err['price_' + k] = '請填數字，例如 1500；還沒決定就勾「還沒決定」。'; });
   if (!body.kind) err.kind = '請選公司或個人。';
   if (body.kind === '公司' && !body.company) err.company = '請填公司名稱。';
-  if (body.kind === '公司' && !taxOk(body.taxId)) err.taxId = '統一編號不對，請再看一下這 8 碼。';
-  if (body.name.length < 2 || !/[^\d\s]/.test(body.name)) err.name = '請告訴我們怎麼稱呼您，例如王小姐。';
+  if (body.kind === '公司' && !taxOk(body.taxId)) err.taxId = '統一編號不對，請檢查這 8 碼。';
+  if (body.name.length < 2 || !/[^\d\s]/.test(body.name)) err.name = '請填稱呼，例如王小姐。';
   if (!body.launch) err.launch = '請選希望上架的年月，還沒決定也可以選。';
   if (!/^(09\d{8}|\+?\d{8,15}|9\d{8})$/.test(body.phone.replace(/[\s\-()（）]/g, ''))) err.phone = '台灣手機是 09 開頭 10 碼，海外請加 +國碼。';
   showErrors(f1, err);
@@ -752,9 +1001,10 @@ f1.onsubmit = function (e) {
   if (Object.keys(err).length) { msg.innerHTML = '<div class="note ng">有 ' + Object.keys(err).length + ' 個地方要再看一下。</div>'; f1.querySelector('.bad').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   var go = document.getElementById('go1'); go.disabled = true; go.textContent = '送出中…'; msg.innerHTML = '';
   send(body).then(function (r) {
-    go.disabled = false; go.textContent = '送出合作需求';
+    go.disabled = false; go.textContent = '送出，取得需求編號';
+    if (r.ok && !r.demo && !/^Q\d{8}$/.test(r.leadId || '')) r = { ok: false, error: '還沒有收到需求編號，資料可能沒有存到，請再送一次。' };
     if (!r.ok) { showErrors(f1, r.fields); msg.innerHTML = '<div class="note ng">' + esc(r.error || '沒有送出，請再試一次。') + '</div>'; return; }
-    lead = r; trackLead(); visit.step = 1; visit.leadId = r.leadId || '';
+    lead = r; if (!r.demo) trackLead(); setLineQ(); $('got1').innerHTML = r.demo ? '<div class="note warn" style="margin:0 0 10px"><b>展示模式：</b>沒有送出，正式送出時這裡會顯示需求編號。</div>' : '<div class="note ok" style="margin:0 0 10px">已收到，需求編號 <b>' + esc(r.leadId) + '</b></div>'; visit.step = 1; visit.leadId = r.leadId || '';
     f1.hidden = true; f2.hidden = false;
     document.getElementById('bar2').classList.add('on');
     document.getElementById('formBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -782,36 +1032,46 @@ f2.onsubmit = function (e) {
   var g = function (id) { return document.getElementById(id).value.trim(); };
   var one = function (n) { return values(f2, n)[0] || ''; };
   var body = { step: 2, leadId: lead && lead.leadId, key: lead && lead.key, brand: g('brand'),
-    channels: values(f2, 'channels'), way: one('way'), provide: one('provide'), qty: one('qty'), place: one('place'), worries: values(f2, 'worries'),
+    channels: values(f2, 'channels'), way: one('way'), provide: values(f2, 'provide'), style: g('style'), material: values(f2, 'material'), shoot: g('shoot'), ship: state.way === 'tweak' ? '' : state.ship, qty: one('qty'), place: one('place'), worries: values(f2, 'worries'),
     note: g('note'), photos: photoData.slice(0, 5) };
   var err = {};
   if (!body.brand) err.brand = '還沒取名可以寫「還沒決定」。';
   if (!body.channels.length) err.channels = '請至少選一個。';
-  ['way', 'provide', 'qty', 'place'].forEach(function (k) { if (!body[k]) err[k] = '請選一個。'; });
+  if (body.style.length < 4) err.style = '請寫具體的商品類型，例如「方頭低跟女鞋」。';
+  if (!body.provide.length && body.way !== '現有款直接做') err.provide = '請選手上有的款式資料。';
+  ['way', 'qty', 'place'].forEach(function (k) { if (!body[k]) err[k] = '請選一個。'; });
   showErrors(f2, err);
   var msg = document.getElementById('msg2');
   if (Object.keys(err).length) { msg.innerHTML = '<div class="note ng">有 ' + Object.keys(err).length + ' 個地方要再看一下。</div>'; f2.querySelector('.bad').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   var go = document.getElementById('go2'); go.disabled = true; go.textContent = '送出中…'; msg.innerHTML = '';
   send(body).then(function (r) {
-    go.disabled = false; go.textContent = '送出完整資料';
+    go.disabled = false; go.textContent = '送出通路與款式資料';
     if (!r.ok) { showErrors(f2, r.fields); msg.innerHTML = '<div class="note ng">' + esc(r.error || '沒有送出，請再試一次。') + '</div>'; return; }
     visit.step = 2; finish(body);
   });
 };
 document.getElementById('skip2').onclick = function () { finish(null); };
-// 資料齊了才提預估價格；缺什麼就說缺什麼
+// 有需求編號才算收件；缺什麼就說缺什麼。送出不等於開始估價
+function setLineQ() {
+  var id = lead && lead.leadId, msg = id ? '需求編號 ' + id + '，補傳參考圖' : '';
+  var url = CONFIG.lineId && id ? 'https://line.me/R/oaMessage/' + encodeURIComponent(CONFIG.lineId) + '/?' + encodeURIComponent(msg) : CONFIG.line;
+  document.querySelectorAll('[data-lineq]').forEach(function (a) {
+    if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    else a.onclick = function (e) { e.preventDefault(); a.textContent = '官方 LINE 連結準備中'; };
+  });
+  $('lineHint').textContent = !url ? '官方 LINE 連結準備中。' : CONFIG.lineId && id ? 'LINE 會帶入需求編號，確認後再自己按送出。' : id ? '傳圖時請附上需求編號 ' + id + '。' : '';
+}
 function finish(body) {
-  if (body) {
-    var miss = [];
-    if (!body.channels.some(function (c) { return c !== '還沒開始賣'; })) miss.push('打算在哪裡賣');
-    if (document.getElementById('priceUndecided').checked) miss.push('建議售價');
-    if (!body.photos.length) miss.push('商品款式（照片或設計圖）');
-    document.getElementById('doneNext').innerHTML = '<div class="note ok" style="text-align:left;margin-bottom:12px">' + (miss.length
-      ? '想請我們預估價格，還需要：' + miss.join('、') + '。補齊後 7 個工作天可以給你預估價。'
-      : '我們看過資料、確認齊全後，7 個工作天可以給你預估價。') + '預估價不是最後價格，會依材料和打樣結果調整。</div>';
-  }
-  f2.hidden = true; document.getElementById('done').hidden = false;
-  document.getElementById('formBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  var miss = [], demo = !lead || lead.demo;
+  if (!body || !body.channels.some(function (c) { return c !== '還沒開始賣'; })) miss.push('預計銷售通路');
+  values(f1, 'items').forEach(function (k) { if (document.querySelector('[data-und="' + k + '"]').checked) miss.push(k + '預計零售價'); });
+  if (!body) miss.push('商品款式');
+  else if (!body.photos.length && body.way !== '現有款直接做') miss.push('商品款式的照片或設計圖');
+  $('doneTitle').innerHTML = demo ? '展示模式<br>資料沒有送出' : '需求編號<br><span class="qid">' + esc(lead.leadId) + '</span>';
+  $('doneNext').innerHTML = '<div class="note ' + (miss.length ? 'warn' : 'ok') + '" style="text-align:left;margin-bottom:12px"><b>' + (miss.length ? '還需要補：' + miss.join('、') : '資料已收到，待確認是否齊全') + '</b><br>通路、售價、款式確認齊全後，才起算 7 個工作天，回覆預估價。正式報價依材料及打樣結果確認。</div>';
+  setLineQ();
+  f2.hidden = true; $('done').hidden = false;
+  $('formBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 </script>
 </body>
