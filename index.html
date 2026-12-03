@@ -235,6 +235,17 @@ footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
 .swatch{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 @media (min-width:760px){.doors{grid-template-columns:1fr 1fr}}
 .matnote{margin-bottom:12px}
+.way .one{font-size:17px;font-weight:700;margin:4px 0}.way .fit{font-size:14px;color:var(--sub);margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.stat i svg{width:24px;height:24px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.stat span{font-size:12px;color:var(--sub)}.stat b{font-size:16px;color:var(--ink);line-height:1.3}.stat em{font-style:normal;font-size:11px;color:var(--gold-d)}
+.way .foot{font-size:12px;color:var(--sub);margin:4px 0 12px}
+.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.quick button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;color:var(--gold-d);cursor:pointer}
+.ack{background:#F2F6EF;border:1px solid #CFDDC9;border-radius:12px;padding:12px 14px;margin-top:10px}.ack b{color:var(--ok)}.ack ol{margin:8px 0;padding-left:20px}.ack li{margin:3px 0}
+.fee2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 16px}.fee2>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}.fee2 b{font-size:17px;color:var(--gold-d);display:block}.fee2 span{font-size:12px;color:var(--sub)}.fee2 p{font-size:14px;margin:6px 0 0}
+.why{margin-bottom:10px}.mini3{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.mini3 li{font-size:13px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 4px}.mini3 i{display:block;margin:0 auto 4px;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#fff;font-style:normal;font-weight:700;line-height:22px}
+button.link{background:none;border:0;color:var(--gold-d);text-decoration:underline;font-weight:700;cursor:pointer;padding:0 0 0 6px;font-size:14px}
 </style>
 </head>
 <body>
@@ -293,22 +304,22 @@ footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
   <p class="kicker">合作方式</p>
   <h2>三種合作方式，<br>先選最接近的一種</h2>
   <p class="muted">點進去就能看到那條路線的流程，時程試算也會自動帶入。</p>
-  <div class="card way" data-card="dev">
-    <h3>完全自主開發</h3>
-    <p>從一張紙版開始，做出符合品牌定位的款式。適合已有明確客群、粉絲或款式方向的品牌與創作者。</p>
-    <ul class="pts"><li><b>每款 300 雙／件起。</b>同一款的顏色和尺寸可以自行搭配，合計 300 即可。</li><li>從零開發，第一版樣製作約 <b>20～30 天</b>，另加空運約 4 天。</li><li>首批生產約 <b>45～55 天</b>，運輸時間另外加。</li></ul><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+<div class="card way" data-card="dev">
+    <h3>完全自主開發</h3><p class="one">從一張紙版開始，做出自己的款。</p><p class="fit">適合：已有明確客群或款式方向的品牌、創作者</p>
+    <div class="stats"><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zm0 0v10l9 4 9-4V7M12 11v10"/></svg></i><span>起訂量</span><b>每款 300 雙／件</b><em>顏色尺寸可搭配</em></div><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M4 20l7-7M6 4a2 2 0 100 4 2 2 0 000-4zm0 12a2 2 0 100 4 2 2 0 000-4zM8 7l12 11M8 17L20 6"/></svg></i><span>第一版樣</span><b>20～30 天</b><em>另加空運 4 天</em></div><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V5h6v16H3zM7 17h2m4 0h2"/></svg></i><span>首批生產</span><b>45～55 天</b></div></div>
+    <p class="foot">＊天數都不含運輸，也不含等材料的時間（需要訂料時另外告知）。</p>
     <a class="btn block" href="#route" data-way="dev">看自主開發流程與時程</a>
   </div>
   <div class="card way" data-card="tweak">
-    <h3>現有款小幅調整</h3>
-    <p>沿用現有款的基礎，調整做得出品牌差異的細節。適合商品方向明確，希望縮短開發時間的品牌或店家。</p>
-    <ul class="pts"><li>起訂量<b>可以低於 300</b>，實際數量依款式而定；開發成本及開發時間也低於完全自主開發。</li><li>修改內容確認後，第一版樣製作約 10 天，加空運約 4 天，<b>約 14 天到手</b>。</li><li>首批生產天數依品項確認，運輸時間另外加。</li></ul><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+    <h3>現有款小幅調整</h3><p class="one">改現有款的細節，做出品牌差異。</p><p class="fit">適合：想縮短開發時間的品牌或店家</p>
+    <div class="stats"><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zm0 0v10l9 4 9-4V7M12 11v10"/></svg></i><span>起訂量</span><b>可低於 300</b><em>依款式而定</em></div><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M4 20l7-7M6 4a2 2 0 100 4 2 2 0 000-4zm0 12a2 2 0 100 4 2 2 0 000-4zM8 7l12 11M8 17L20 6"/></svg></i><span>第一版樣</span><b>約 10 天</b><em>另加空運 4 天</em></div><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V5h6v16H3zM7 17h2m4 0h2"/></svg></i><span>首批生產</span><b>依品項確認</b></div></div>
+    <p class="foot">＊天數都不含運輸，也不含等材料的時間（需要訂料時另外告知）。</p>
     <a class="btn block" href="#route" data-way="tweak">看可調整的細節與時程</a>
   </div>
   <div class="card way" data-card="ready">
-    <h3>現有款直接做</h3>
-    <p>適合先少量試賣，或替店裡補一款好搭的商品。</p>
-    <ul class="pts"><li>女鞋<b>每色 15 雙、每款合計 30 雙起</b>。其他品項依款式確認。</li><li>首批生產約 <b>25 天</b>，運輸時間另外加。</li></ul><div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div>
+    <h3>現有款直接做</h3><p class="one">挑現有款，加上自己的品牌。</p><p class="fit">適合：先少量試賣，或補一款好搭的商品</p>
+    <div class="stats"><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zm0 0v10l9 4 9-4V7M12 11v10"/></svg></i><span>起訂量</span><b>每款 30 雙起</b><em>女鞋每色 15 雙</em></div><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M4 20l7-7M6 4a2 2 0 100 4 2 2 0 000-4zm0 12a2 2 0 100 4 2 2 0 000-4zM8 7l12 11M8 17L20 6"/></svg></i><span>確認樣</span><b>約 7 天</b><em>另加空運 4 天</em></div><div class="stat"><i><svg viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V5h6v16H3zM7 17h2m4 0h2"/></svg></i><span>首批生產</span><b>約 25 天</b></div></div>
+    <p class="foot">＊天數都不含運輸，也不含等材料的時間（需要訂料時另外告知）。</p>
     <a class="btn block" href="#route" data-way="ready">看選款方式與到貨時間</a>
   </div>
   <div class="brandline">
@@ -376,8 +387,8 @@ footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
   <div class="panel" data-panel="ready" hidden>
     <div class="vflow">
       <details open><summary><i>1</i>提供類型</summary><div class="ans">說出要找的商品類型，例如「方頭低跟女鞋」或「可放 A4 的通勤包」。
-        <div class="field" style="margin:10px 0 0"><label for="readyType">要找的商品類型</label><input id="readyType" maxlength="80" placeholder="例如 方頭低跟女鞋"><div class="hint">填好會自動帶進需求表。</div></div>
-        <p class="next">下一步：依類型整理幾款可以做的現有款供挑選。</p></div></details>
+        <div class="field" style="margin:10px 0 0"><label for="readyType">要找的商品類型</label><input id="readyType" maxlength="80" placeholder="例如 方頭低跟女鞋"><div class="pills quick" id="readyQuick"><button type="button">小白鞋</button><button type="button">方頭低跟女鞋</button><button type="button">樂福鞋</button><button type="button">可放 A4 的通勤包</button><button type="button">皮帶</button></div></div><div id="readyOut" aria-live="polite"></div>
+        <p class="next">下一步：收到需求表後 7 天內，整理幾款現有款，附照片用 LINE 傳給你挑。</p></div></details>
       <details><summary><i>2</i>選現有款</summary><div class="ans">從整理好的款式挑選，再確認顏色、數量與品牌標誌。<div data-logo></div><p class="next">下一步：看確認樣。</p></div></details>
       <details><summary><i>3</i>看確認樣</summary><div class="ans">顏色與材料確認後，確認樣製作約 7 天，加空運約 4 天，約 11 天收到。收到後核對顏色、尺寸與品牌標示。<div class="hint matnote">備註：以上天數不含等材料的時間。需要訂購或訂製材料時，要另外加上材料時間；每種材料不同，確認材料後告知。</div><p class="next">下一步：樣品沒問題，就簽樣、付訂金。</p></div></details>
       <details><summary><i>4</i>簽樣、付訂金</summary><div class="ans">簽名確認樣品及規格，並收到三成訂金後，才開始計算交期。<p class="next">下一步：開始生產。</p></div></details>
@@ -414,20 +425,20 @@ footer{padding:40px 0 120px;text-align:center;color:var(--sub);font-size:13px}
 <section class="scene reveal" id="pricing"><div class="wrap">
   <p class="kicker">費用</p>
   <h2>開發費與單價，<br>分開報清楚</h2>
-  <p>開發費依材料、工藝與樣板製作內容先報價，付款後開始開發。首批同款達 300 雙／件，已付的開發費可折抵貨款。首批未滿 300 也可以討論，報價會分開列出需支付的樣板開發費與商品單價，方便掌握首批預算，之後補單也有清楚的商品單價可參考。</p>
+  <div class="fee2"><div><b>開發費</b><span>做樣板的費用</span><p>依材料、工藝與樣板內容報價，付款後開始開發。首批同款達 300，可折抵貨款。</p></div><div><b>商品單價</b><span>每件的價格</span><p>首批和之後補單都照這個價。未滿 300 也可以談，會和開發費分開列。</p></div></div>
+  <div class="why"><b>先算算看：每件可以花多少成本？</b><ol class="mini3"><li><i>1</i>填想賣的價格</li><li><i>2</i>算出每件目標成本</li><li><i>3</i>一起討論材料和做法</li></ol></div>
   <div class="have" id="priceCalc">
-    <div class="q">從售價，算出每件目標成本</div>
+    <div class="q">從售價，算出每件目標成本</div><div class="hint" style="margin:-4px 0 8px">兩格都填：零售價（或實際賣價）＋售價倍率，就會馬上算出來。</div>
     <div class="two">
       <div class="field"><label for="pcPrice">預計零售價</label><input id="pcPrice" inputmode="numeric" placeholder="例如 1500"></div>
       <div class="field"><label for="pcOff">折扣</label><select id="pcOff"><option value="1">不打折</option><option value="0.95">95 折</option><option value="0.9">9 折</option><option value="0.85">85 折</option><option value="0.8">8 折</option><option value="0.75">75 折</option><option value="0.7">7 折</option><option value="0.6">6 折</option><option value="0.5">5 折</option></select></div>
       <div class="field"><label for="pcSell">或直接填實際賣價</label><input id="pcSell" inputmode="numeric" placeholder="有填就以這格為準"></div>
-      <div class="field"><label for="pcTimes">售價倍率</label><input id="pcTimes" inputmode="decimal" placeholder="例如 3"></div>
+      <div class="field"><label for="pcTimes">售價倍率</label><input id="pcTimes" inputmode="decimal" placeholder="賣價是成本的幾倍"><div class="hint">倍率＝賣價 ÷ 成本，照你自己的訂價方式填。</div></div>
     </div>
     <details><summary>還要預留通路費、運費或包裝費（選填）</summary><div class="ans"><div class="field"><label for="pcCh">每件通路費</label><input id="pcCh" inputmode="numeric"></div><div class="field"><label for="pcFr">每件運費</label><input id="pcFr" inputmode="numeric"></div><div class="field"><label for="pcBox">每件包裝費</label><input id="pcBox" inputmode="numeric"></div></div></details>
     <div id="pcOut" aria-live="polite"></div>
-    <button type="button" class="btn ghost block" id="pcDemo">帶入範例看看：1,500 元打 8 折</button>
   </div>
-  <p class="muted">這裡算的是自己的目標成本。確認<b>預計銷售通路、預計零售價和商品款式</b>齊全後，才起算 7 個工作天，由皇霆提供預估價。正式報價依材料及打樣結果確認。</p>
+  <div class="note warn" style="margin:12px 0"><b>目標成本不代表一定做得到。</b>我們用它來討論材料和做法，確認做得到，才決定要不要打樣。</div><p class="muted">這裡算的是自己的目標成本。確認<b>預計銷售通路、預計零售價和商品款式</b>齊全後，才起算 7 個工作天，由皇霆提供預估價。正式報價依材料及打樣結果確認。</p>
   <div class="cta"><a class="btn" href="#join">填寫合作需求</a><a class="btn line" data-line href="#join">加 LINE 聊合作需求</a></div>
   <h3 id="materials" style="margin-top:34px;font-size:22px">材料怎麼選？</h3>
   <p>先選在意的事，再看哪些材料值得比較。選好的偏好會帶進需求表。</p>
@@ -859,7 +870,16 @@ document.querySelectorAll('[data-logo]').forEach(function (box) {
   var b = box.querySelector('button'), d = b.nextElementSibling;
   b.onclick = function () { d.hidden = !d.hidden; b.setAttribute('aria-expanded', !d.hidden); b.textContent = d.hidden ? '看 Logo 可以放哪裡' : '收起 Logo 位置'; };
 });
-$('readyType').oninput = function () { $('style').value = this.value; };
+function readyFeedback() {
+  var v = $('readyType').value.trim(), o = $('readyOut');
+  if (!v) { o.innerHTML = ''; return; }
+  $('style').value = v;
+  o.innerHTML = '<div class="ack"><b>✓ 已記下「' + esc(v) + '」</b>，也帶進下面的需求表了。<ol><li>送出需求表（約 2 分鐘）</li><li>收到需求表後 <b>7 天內</b>，依「' + esc(v) + '」整理幾款現有款，附照片用 LINE 傳給你挑</li><li>挑好後看確認樣，約 7 天＋空運 4 天</li></ol><div class="hint">想更準：可以在需求表補上跟高、顏色、預計售價或參考圖。</div><a class="btn block" href="#join">接著填需求表</a></div>';
+}
+$('readyType').oninput = function () { $('style').value = this.value; clearTimeout(readyFeedback.t); readyFeedback.t = setTimeout(readyFeedback, 500); };
+$('readyType').onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); readyFeedback(); } };
+[].forEach.call(document.querySelectorAll('#readyQuick button'), function (b) { b.onclick = function () { $('readyType').value = b.textContent; readyFeedback(); }; });
+['pcPrice', 'pcSell', 'pcTimes'].forEach(function (id) { $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); this.blur(); priceCalc(); } }); });
 
 /* ===== 時程試算 =====
    生產天數一律不含運輸：自主開發 45～55、現有款 25，另加選的運輸；材料時間另計 */
@@ -937,9 +957,9 @@ function num(id) { var n = parseFloat($(id).value.replace(/[,，元\s]/g, '')); 
 function money(n) { return (n < 0 ? '-' : '') + 'NT$' + Math.abs(Math.round(n)).toLocaleString('en-US'); }
 function priceCalc() {
   var sell = num('pcSell') || Math.round(num('pcPrice') * +$('pcOff').value), times = num('pcTimes'), out = $('pcOut');
-  if (!sell || !times) { out.innerHTML = '<div class="hint">填售價和倍率，就能看到每件目標成本。</div>'; return; }
+  if (!sell || !times) { out.innerHTML = (sell || times) ? '<div class="note warn">還差一格：填' + (sell ? '<b>售價倍率</b>' : '<b>預計零售價</b>') + '，就會算出每件目標成本。</div>' : '<div class="hint">填售價和倍率，就能看到每件目標成本。</div>'; return; }
   var cost = sell / times, keep = num('pcCh') + num('pcFr') + num('pcBox');
-  out.innerHTML = '<div class="back">實際賣價 ' + money(sell) + ' ÷ 倍率 ' + times + '<br>每件目標成本 <span class="bigcost">' + money(cost) + '</span>' +
+  out.innerHTML = '<div class="back">實際賣價 ' + money(sell) + ' ÷ 倍率 ' + times + '<br>每件目標成本 <span class="bigcost">' + money(cost) + '</span>' + '<div class="hint" style="margin-top:8px">這是討論的起點，不是報價。皇霆會依這個數字看用什麼材料、做不做得到，確認可行才開始打樣；做不到時，會一起調整材料、做法或售價。</div>' +
     (keep ? '<br>預留費用 ' + money(keep) + '，' + (cost >= keep ? '剩下的商品成本空間 <b>' + money(cost - keep) + '</b>' : '<b>超過目標成本 ' + money(keep - cost) + '</b>，可以調整售價或預留費用再看') : '') + '</div>' +
     (num('pcPrice') ? '<button type="button" class="btn ghost block" id="pcUse" style="margin:10px 0">把零售價帶進需求表的' + esc($('calcItem').value) + '</button>' : '');
   var u = $('pcUse'); if (u) u.onclick = function () {
@@ -948,7 +968,7 @@ function priceCalc() {
   };
 }
 ['pcPrice', 'pcSell', 'pcTimes', 'pcCh', 'pcFr', 'pcBox'].forEach(function (id) { $(id).oninput = priceCalc; }); $('pcOff').onchange = priceCalc;
-$('pcDemo').onclick = function () { $('pcPrice').value = '1500'; $('pcOff').value = '0.8'; $('pcSell').value = ''; $('pcTimes').value = '3'; priceCalc(); };
+
 
 /* ===== 材料比較 ===== */
 var MATS = [
