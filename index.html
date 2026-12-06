@@ -275,7 +275,6 @@ button.link{background:none;border:0;color:var(--gold-d);text-decoration:underli
   <a href="#ways" data-page="ways">合作方式</a>
   <a href="#route" data-page="route">流程與交期</a>
   <a href="#budget" data-page="budget">算進貨預算</a>
-  <a href="#pricing" data-page="pricing">報價與付款</a>
   <a href="#faq" data-page="faq">常見問題</a>
   <a href="#join" data-page="join">填合作需求</a>
 </div></nav>
@@ -463,34 +462,20 @@ button.link{background:none;border:0;color:var(--gold-d);text-decoration:underli
   <div class="note warn" style="margin:12px 0"><b>進貨預算是品牌自己的目標，</b>正式報價依材料、工藝與樣品確認。<a class="textlink" href="#faq-quote">多久可以拿到預估價？</a></div>
 </div></section>
 
-<section class="scene reveal need-way" id="pricing"><div class="wrap">
-  <p class="kicker">報價與付款</p>
-  <div class="gate"><h2>先選一種合作方式</h2><p class="muted">選好後，這一頁會換成那一種的內容。</p><div class="gate-ways"><button type="button" data-way="dev"><b>完全自主開發 <span class="oem">OEM</span></b><span>從一張紙版做出自己的款｜每款 300 起</span></button><button type="button" data-way="tweak"><b>現有款小幅調整 <span class="oem">ODM</span></b><span>改現有款的細節｜可低於 300</span></button><button type="button" data-way="ready"><b>現有款直接做 <span class="oem">ODM</span></b><span>挑現有款加上品牌｜每款 50 起</span></button></div></div>
-  <h2>打樣費逐款報，<br>何時付多少先講清楚</h2>
-  <div class="seg" role="group" aria-label="切換合作方式"><button type="button" data-way="dev">自主開發</button><button type="button" data-way="tweak">小幅調整</button><button type="button" data-way="ready">現有款直接做</button></div>
-  <div class="pay">
-    <div><b>1｜開發前</b><p data-for="dev tweak">打樣費逐款評估，<b>開始前先提供金額</b>，確認並付款後才安排打樣。</p><p data-for="ready">不用打樣費，選好款式後，確認樣免費寄給你確認。</p></div>
-    <div><b>2｜量產前</b><p>確認樣簽妥、三成訂金入帳，才採購量產用料並起算交期。</p></div>
-  </div>
-  <p><a class="textlink" href="#faq-pay">打樣費折抵、尾款、包裝報價，看常見問題</a></p>
-  <p class="muted">已經在合作的，本款打樣費、本次應預付的金額和折抵條件，會列在你的專屬進度頁。</p>
-  <div class="cta"><a class="btn" href="#join">填合作需求</a><a class="btn line" data-line href="#join">加 LINE 直接問</a></div>
-  <h3 id="materials" style="margin-top:34px;font-size:22px">材料怎麼選？</h3>
-  <p>先選在意的事，再看哪些材料值得比較。選好的偏好，會自動幫你勾在「填合作需求」的表單裡。</p>
-  <div class="pills" data-name="matPref" data-multi id="matPref" style="margin-bottom:14px"></div>
-  <div id="matList" aria-live="polite"></div>
-  <p class="muted">實際手感、厚度與耐用度隨料號而異，以看料和打樣結果為準。</p>
-</div></section>
-
 <!-- 常見問題 -->
 <section class="scene reveal" id="faq"><div class="wrap">
   <p class="kicker">常見問題</p>
   <h2>先看看這些<br>常問的事</h2>
   <details open><summary>同一款 300 能不能分色／分尺寸？</summary><div class="ans">可以。自主開發每款 300 雙／件起，同一款的顏色和尺寸可以自行搭配，合計 300 即可。</div></details>
+  <details id="faq-fee"><summary>打樣費怎麼算？什麼時候付？</summary><div class="ans">自主開發、小幅調整：打樣費依材料、工藝、版型及模具需求逐款評估，開始前先提供金額，確認並付款後才安排打樣。<br>現有款直接做：不用打樣費，選好款式後，確認樣免費寄給你確認。<br>量產前：確認樣簽妥、三成訂金入帳，才採購量產用料並起算交期。</div></details>
   <details id="faq-quote"><summary>多久可以拿到預估價？</summary><div class="ans">現有款直接做：款式確認後，7 個工作天內提供預估價。<br>自主開發、小幅調整：材料和款式都確認後，7 個工作天內提供預估價，覺得可以再開始。<br>預估價不是正式報價，正式報價依材料、工藝與樣品確認。</div></details>
   <details id="faq-pay"><summary>打樣費可以折抵嗎？尾款什麼時候付？</summary><div class="ans">自主開發：同款首批達 300 雙／件，已付打樣費可折抵貨款；未滿 300 可談承作，若承作，打樣費不退、不折抵。<br>小幅調整：有下大貨，已付打樣費可折抵貨款；只做樣品、沒有下大貨，打樣費不退。<br>現有款直接做：不用打樣費，確認樣免費。<br>尾款：第一次合作，到貨後付清；之後可以再談月結。<br>已經在合作的，本款打樣費、應預付金額和折抵條件，會列在你的專屬進度頁。</div></details>
   <details id="faq-pack"><summary>包裝怎麼報價？起訂量多少？</summary><div class="ans">商品報價不含包裝，包裝依你選的做法另外報價，我們可以協助規劃。<br>不印 Logo 的盒子、收納袋約 300 個起；袋子、PP 袋依款式確認；包裝要印 Logo 的，起訂量大多在 1,000 個左右。第一次回覆樣品時就可以開始討論，簽樣投產前定案。</div></details>
   <details id="faq-time"><summary>交期試算是怎麼算的？</summary><div class="ans">基本試算以一般材料容易取得、模具已就緒為前提。自主開發第一版用 30 天、生產用 55 天估，實際可能早幾天。需要訂購或訂製材料、或要開模具時，要另外加上工廠確認的天數，確認後才排得出確定日期。急的話整批貨可以改海快（約 7 天）或空運（約 5 天），補運費差額。</div></details>
+  <details id="materials"><summary>材料怎麼選？</summary><div class="ans">先選在意的事，再看哪些材料值得比較。選好的偏好，會自動幫你勾在「填合作需求」的表單裡。
+    <div class="pills" data-name="matPref" data-multi id="matPref" style="margin:10px 0 14px"></div>
+    <div id="matList" aria-live="polite"></div>
+    <p class="muted">實際手感、厚度與耐用度隨料號而異，以看料和打樣結果為準。</p></div></details>
   <details><summary>為什麼自主開發需要時間？</summary><div class="ans">圖與實物可能有落差。樣品到手後要試穿、試背、試用，再依回饋修樣，品牌方簽名後才定案。每次修樣製作約 10 天，加空運約 4 天；收到後還有試用、回覆與確認的時間，所以回覆得越快，開發越快。<div class="hint matnote">備註：以上天數不含訂材料和開模具的時間。需要訂購或訂製材料、或要開模具時，要另外加上時間；確認後告知。</div></div></details>
   <details><summary>交期哪一天開始算？</summary><div class="ans">確認樣已簽妥、三成訂金已入帳，兩樣都完成的那一天開始算；兩者日期不同時，以較晚的那天起算。只簽樣、還沒收到訂金，不開始量產。</div></details>
   <details><summary>海運、海快、空運怎麼選？</summary><div class="ans">大陸出貨的整批貨：海運約 15 天（報價已含）、海快約 7 天、空運約 5 天，改海快或空運補運費差額。樣品寄送時間另外算。<br><a class="textlink" href="#timeline">切換運輸方式，試算到貨時間</a></div></details>
@@ -1124,7 +1109,7 @@ f2.querySelector('[data-name="way"]').addEventListener('change', function () { v
 drawMats(); priceCalc(); setWay('dev', false);
 
 /* ===== 分頁：一次看一頁。畫面上的「上一頁」、手機返回鍵都回到前一頁；填到一半的資料都留著，不會不見 ===== */
-var PAGES = [['home', '我們是誰', ['top', 'about']], ['ways', '合作方式', ['ways']], ['route', '流程與交期', ['route', 'timeline']], ['budget', '算進貨預算', ['budget']], ['pricing', '報價與付款', ['pricing']], ['faq', '常見問題', ['faq']], ['join', '填合作需求', ['join', 'together']]];
+var PAGES = [['home', '我們是誰', ['top', 'about']], ['ways', '合作方式', ['ways']], ['route', '流程與交期', ['route', 'timeline']], ['budget', '算進貨預算', ['budget']], ['faq', '常見問題', ['faq']], ['join', '填合作需求', ['join', 'together']]];
 (function () { var j = $('join'), t = $('together'); t.parentNode.insertBefore(j, t); })();  // 留資料表單放前面
 function pageIdx(k) { for (var i = 0; i < PAGES.length; i++) if (PAGES[i][0] === k) return i; return 0; }
 function pageOf(el) {
